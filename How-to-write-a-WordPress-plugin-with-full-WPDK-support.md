@@ -92,7 +92,7 @@ that you have to put at the end of the class definition. In this way, your plugi
     }
 
     $GLOBALS['TestPlugin'] = new TestPlugin();
-````
+```
 
 Please note that creating an instance of `TestPlugin` class *does not mean activating the whole plugin into the WordPress environment*. The physical activation of plugin is as usual demanded to normal WordPress flow.
 
