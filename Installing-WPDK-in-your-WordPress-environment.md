@@ -1,3 +1,11 @@
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[A little in-depth analysis of View and View Controller sub-pattern]]</td>
+<td nowrap>[[WPDK How-tos]] &raquo; </td>
+</tr>
+</table>
+
 To start developing with *WPDK framework*, first of all you have to install *WPDK* in your WordPress environment. Please follow these simple rules to accomplish this task.
 
 1. Verify the system requirements:
@@ -12,3 +20,11 @@ To start developing with *WPDK framework*, first of all you have to install *WPD
 Done. *WPDK* framework is installed in your environment.
 
 **Please note that you won't see WPDK framework in your WordPress plugins dashboard, because WPDK does not need to be activated. Once installed, WPDK is immediately ready and available.**
+
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[A little in-depth analysis of View and View Controller sub-pattern]]</td>
+<td nowrap>[[WPDK How-tos]] &raquo; </td>
+</tr>
+</table>
