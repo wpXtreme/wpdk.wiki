@@ -5,11 +5,11 @@
 </tr>
 </table>
 
-Writing a WordPress plugin with full *WPDK* support means using all the *WPDK* features in your code to create a solid product, that is fast to execute, and easy to maintain and evolve.
+Writing a WordPress plugin with full WPDK support means using all the WPDK features in your code to create a solid product, that is fast to execute, and easy to maintain and evolve.
 
-For reaching this goal, you have to follow some simple rules and you have to use some simple tricks in your source code. All of them are described in this page, step by step. If you don't follow them, you can anyway use *WPDK* for specific tasks; but you loose all the major gains *WPDK* is ready to give you.
+For reaching this goal, you have to follow some simple rules and you have to use some simple tricks in your source code. All of them are described in this page, step by step. If you don't follow them, you can anyway use WPDK for specific tasks; but you loose all the major gains WPDK is ready to give you.
 
-First of all, you have to completely develop your plugin in an object oriented approach, extending some basic *WPDK* object. This is necessary not only for a better encapsulation of data, but also to make a full use of [WPDK autoloading technology](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#wpdk-autoloading-technology).
+First of all, you have to completely develop your plugin in an object oriented approach, extending some basic WPDK object. This is necessary not only for a better encapsulation of data, but also to make a full use of [WPDK autoloading technology](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#wpdk-autoloading-technology).
 
 Let's assume that you are creating a new WordPress plugin, named `Test Plugin`.
 
@@ -44,7 +44,7 @@ Please note the declaration of a class named `TestPlugin`, that extends `WPDKWor
 
 The `WPDKWordPressPlugin` class is one of the most important class of the whole *WPDK framework*. It encapsulates all init procedures for a plugin, and provides the fundamental startup of a plugin in order to make it full compatible with the WPDK standard. You rarely (never) instantiate `WPDKWordPressPlugin` object directly. Instead, you instantiate subclasses of the `WPDKWordPressPlugin` class.
 
-In *WPDK* environment, this class **must** be used to extend the main class of a plugin: its goal is to initialize the environment in which the plugin itself operates.
+In WPDK environment, this class **must** be used to extend the main class of a plugin: its goal is to initialize the environment in which the plugin itself operates.
 
 In addition to initializing, `WPDKWordPressPlugin` class performs automatically for you a large series of standard procedures needed in normal coding of a WordPress standard Plugin, and gives access to a lot of properties and methods really useful for your develop:
 
@@ -105,7 +105,7 @@ Please note that creating an instance of `TestPlugin` class *does not mean activ
 
 ### Filesystem guideline
 
-In order to get all benefits from *WPDK framework* we suggest you to use a standard organization for your plugin filesystem. The *WPDK framework* prepares for you a set of standard folder reference properties accessible from `TestPlugin` main class instance. The standard plugin filesystem recognised from *WPDK* has this form:
+In order to get all benefits from *WPDK framework* we suggest you to use a standard organization for your plugin filesystem. The *WPDK framework* prepares for you a set of standard folder reference properties accessible from `TestPlugin` main class instance. The standard plugin filesystem recognised from WPDK has this form:
 
 * **Your Plugin main folder**
   * assets/
@@ -614,11 +614,11 @@ In `admin` method, you can insert all code your plugin needs to execute in the a
 
 ### WPDKWordPressAdmin class
 
-*WPDK* has another most important class that encapsulates tasks to perform in the admin side of WordPress: `WPDKWordPressAdmin`. See related documentation or [the How-To section](@ref page_howto) for all details.
+WPDK has another most important class that encapsulates tasks to perform in the admin side of WordPress: `WPDKWordPressAdmin`. See related documentation or [the How-To section](WPDK How-tos) for all details.
 
 ### WPDK autoloading technology
 
-This is a basic guide, that shows you how to develop your plugin in order to made it full compatible with all *WPDK* features. To make use of powerful *WPDK autoloading technology*, see [the How-To section](WPDK How-tos) for examples of use of this technology integrated in this plugin model.
+This is a basic guide, that shows you how to develop your plugin in order to made it full compatible with all WPDK features. To make use of powerful *WPDK autoloading technology*, see [the How-To section](WPDK How-tos) for examples of use of this technology integrated in this plugin model.
 
 <table>
 <tr>
