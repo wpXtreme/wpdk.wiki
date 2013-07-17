@@ -1,7 +1,3 @@
-[[_TOC_]]
-
-
-
 ### TABLE OF CONTENTS
 
 * [[Introducing]]
