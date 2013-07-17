@@ -1,7 +1,7 @@
 <table>
 <tr>
-<td>[[Home]]</td>
-<td width="100%">[[Overview]]</td>
+<td width="100%">[[Home]]</td>
+<td>[[Overview]]</td>
 </tr>
 </table>
 
@@ -36,6 +36,9 @@ Using *WPDK* framework in your WordPress creations, these are the main advantage
 
 * **Your WordPress creations become up to 50% faster**, thanks to the *WPDK autoloading technology*: you can load, parse and execute the sole PHP source code necessary to fulfil the HTTP request incoming from client. *Any other WPDK PHP source code that is not involved in the HTTP transaction is simply not loaded at all*, thus dramatically increasing the speed of loading and execution of your code.
 
-***
-[[Home]] - next [[Overview]]
-***
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td>[[Overview]]</td>
+</tr>
+</table>
