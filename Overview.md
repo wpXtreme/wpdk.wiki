@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td width="100%">[[Home]]</td>
-<td nowrap> &#955; [[Introducing]]</td>
+<td nowrap> &laquo; [[Introducing]]</td>
 <td nowrap>[[WPDK features]] &#955; </td>
 </tr>
 </table>
