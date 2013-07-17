@@ -6,7 +6,7 @@
 </tr>
 </table>
 
-In *MVC pattern*, there is a separation between model and its views. In pure pattern, a model interacts with its views through a controller(s).
+In MVC pattern, there is a separation between model and its views. In pure pattern, a model interacts with its views through a controller(s).
 
 WPDK implements this pattern by the use of two fundamental classes, that a developer can (have to) specialize extending them with its own needs: `WPDKView`, and `WPDKViewController` classes.
 
@@ -21,7 +21,7 @@ This is the typical hierarchy handled by a specialized instance of `WPDKViewCont
 
 To display your HTML markup content you can choose several methods:
 
-1. Overriding `WPDKViewController` `display` method
+### 1. Overriding `WPDKViewController` `display()` method
 
 Overriding `display` method in specialized `WPDKViewController` class allows a developer to set a custom content for its instances. The same for `WPDKView` class.
 
@@ -57,7 +57,7 @@ Your content
 
 As you see from above example, your content is out of any `div` container.
 
-2. Create your custom `WPDKView`
+### 2. Create your custom `WPDKView`
 
 The best way to manage your custom content is create your custom (and reusable) `WPDKView`
 
@@ -72,7 +72,6 @@ class SecondViewController extends WPDKViewController {
     $view = new CustomView();
     $this->viewHead->addSubview( $view );
   }
-
 }
 
 class CustomView extends WPDKView {
@@ -87,7 +86,6 @@ class CustomView extends WPDKView {
     ?>
     <h3>I'm a TAG h4 for second view controller in a custom view</h3>
   <?php
-
   }
 }
 ```
