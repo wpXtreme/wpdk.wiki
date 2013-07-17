@@ -1,6 +1,9 @@
-***
-[Home](Home) 
-***
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[WPDK How-tos]]</td>
+</tr>
+</table>
 
 Writing a WordPress plugin with full *WPDK* support means using all the *WPDK* features in your code to create a solid product, that is fast to execute, and easy to maintain and evolve.
 
@@ -616,3 +619,10 @@ In `admin` method, you can insert all code your plugin needs to execute in the a
 ### WPDK autoloading technology
 
 This is a basic guide, that shows you how to develop your plugin in order to made it full compatible with all *WPDK* features. To make use of powerful *WPDK autoloading technology*, see [the How-To section](@ref page_howto) for examples of use of this technology integrated in this plugin model.
+
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[WPDK How-tos]]</td>
+</tr>
+</table>
