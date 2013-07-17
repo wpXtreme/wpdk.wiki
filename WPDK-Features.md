@@ -1,3 +1,12 @@
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[WPDK features]]</td>
+<td nowrap>[[A little in-depth analysis of View and View Controller sub-pattern]] &raquo; </td>
+</tr>
+</table>
+
+
 ### WPDK is completely object oriented
 
 Any element of *WPDK* has been developed following **object oriented paradigm**, according to the current *PHP* model.
@@ -66,3 +75,11 @@ This is made possible through the embedded *WPDK autoloading technology*, based 
 But that's not all. If you develop your WordPress creation following some simple rules ( that include a full object oriented approach to your develop ), the *WPDK autoloading technology* becomes available also to your creation, even it is totally external to *WPDK*. This is another key point, that can dramatically increasing the speed of loading and execution of your code, *up to 50% faster than normal file inclusion*.
 
 [Click here](questo link da fare) to see how easy is developing your WordPress creation using *WPDK* for automatically gaining *WPDK autoloading technology* in your own code.
+
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[WPDK features]]</td>
+<td nowrap>[[A little in-depth analysis of View and View Controller sub-pattern]] &raquo; </td>
+</tr>
+</table>
