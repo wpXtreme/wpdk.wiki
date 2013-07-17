@@ -2,7 +2,7 @@
 <tr>
 <td width="100%">[[Home]]</td>
 <td nowrap>[[Introducing]]</td>
-<td nowrap>[[WPDK features]]</td>
+<td nowrap>[[WPDK features]] :arrow_forward:</td>
 </tr>
 </table>
 
