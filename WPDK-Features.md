@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td width="100%">[[Home]]</td>
-<td nowrap> &laquo; [[WPDK features]]</td>
+<td nowrap> &laquo; [[Overview]]</td>
 <td nowrap>[[A little in-depth analysis of View and View Controller sub-pattern]] &raquo; </td>
 </tr>
 </table>
@@ -79,7 +79,7 @@ But that's not all. If you develop your WordPress creation following some simple
 <table>
 <tr>
 <td width="100%">[[Home]]</td>
-<td nowrap> &laquo; [[WPDK features]]</td>
+<td nowrap> &laquo; [[Overview]]</td>
 <td nowrap>[[A little in-depth analysis of View and View Controller sub-pattern]] &raquo; </td>
 </tr>
 </table>
