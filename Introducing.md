@@ -1,6 +1,8 @@
-| Back     | Previous            | Next            |
-| ---------|--------------------:|----------------:|  
-| [[Home]] |                     | [[Overview]]    |
+<table width="100%">
+<tr>
+<td>[[Home]]</td>
+</tr>
+</table>
 
 ### Welcome to the official documentation of **WPDK**.
 
