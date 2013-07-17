@@ -1,6 +1,10 @@
-***
-[[Home]] - prev [[Overview]] | next [[WPDK features]]
-***
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td>[[Overview]]</td>
+<td>[[WPDK features]]</td>
+</tr>
+</table>
 
 Developing WordPress plugins and themes in a productive, solid form that is also easy to maintain, is one of the goals (dreams) of every WordPress developer.
 
@@ -18,3 +22,11 @@ For example, in creating the main object that contains the basic infrastructure 
 But you have also a great number of useful extensions for your develop: an enhanced database handling, an infrastructure to handle plugin specific configuration, many helpers on array, date and time, crypting, a powerful and dynamic way to create HTML forms and sections for a better user experience, and so on.
 
 You can get all documentation you need about *WPDK* framework through your PHP IDE ( all source code is documented in PHPDoc format compatible with the Doxygen tool ), or navigating this documentation.
+
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td>[[Overview]]</td>
+<td>[[WPDK features]]</td>
+</tr>
+</table>
