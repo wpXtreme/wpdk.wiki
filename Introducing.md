@@ -11,7 +11,7 @@ WPDK is the acronym of **WordPress Development Kit**. It is a *PHP framework* wr
 
 If you want to read an overview of WPDK and its purpose, please [click here](Overview).
 
-If you want to see examples and how-to about WPDK in action, please [click here](How To).
+If you want to see examples and how-to about WPDK in action, please [click here](WPDK How-Tos).
 
 These are the main features of WPDK:
 
