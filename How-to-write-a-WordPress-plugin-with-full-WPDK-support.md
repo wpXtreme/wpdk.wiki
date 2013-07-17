@@ -10,7 +10,7 @@ Your first step is defining the main class of your WordPress plugin, your *plugi
 
 In the root directory of your plugin, create a file named `testplugin.php`. Inside this file, insert the WordPress standard comment for recognize this plugin, and the definition of the main class:
 
-````php
+```php
 /**
  * Plugin Name: Test Plugin
  * Plugin URI: http://your-domain.com
@@ -29,7 +29,7 @@ if( !class_exists( 'TestPlugin' ) ) {
   class TestPlugin extends WPDKWordPressPlugin {
   }
 }
-````
+```
 
 Please note the declaration of a class named `TestPlugin`, that extends `WPDKWordPressPlugin` class. We have to deepen the behaviour of the `WPDKWordPressPlugin` class, because your main class inherits all things it needs directly from it.
 
