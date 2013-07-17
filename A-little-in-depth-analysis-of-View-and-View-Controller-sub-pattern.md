@@ -12,6 +12,8 @@ WPDK implements this pattern by the use of two fundamental classes, that a devel
 
 `WPDKViewController` class exposes methods and properties to manage the whole *HTML* display into the work area of WordPress Administration Screen. Upon request, it provides a view that can be displayed or interacted with. Often, this view is the root view for a more complex hierarchy of views, implemented by specialized instances of `WPDKView` class. The view controller acts as the central coordinating agent for the view hierarchy, handling exchanges between the views and any relevant controller or data objects.
 
+![View Controller Schema](http://wpxtreme.github.io/wpdk/documentation/images/view-controller.png)
+
 This is the typical hierarchy handled by a specialized instance of `WPDKViewController` class:
 
  * header with icon and title + optional button add = an instance of `WPDKHeaderView` class.
