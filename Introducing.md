@@ -7,13 +7,13 @@
 
 ### Welcome to the official documentation of **WPDK**.
 
-*WPDK* is the acronym of **WordPress Development Kit**. It is a *PHP framework* written for WordPress environment, that improves WordPress kernel and enhances its base functions and classes. The primary goal of *WPDK* is **to make productive, solid and easy to maintain the creation and the evolution of your plugins and themes**.
+WPDK is the acronym of **WordPress Development Kit**. It is a *PHP framework* written for WordPress environment, that improves WordPress kernel and enhances its base functions and classes. The primary goal of WPDK is **to make productive, solid and easy to maintain the creation and the evolution of your plugins and themes**.
 
-If you want to read an overview of *WPDK* and its purpose, please [click here](Overview).
+If you want to read an overview of WPDK and its purpose, please [click here](Overview).
 
-If you want to see examples and how-to about *WPDK* in action, please [click here](How To).
+If you want to see examples and how-to about WPDK in action, please [click here](How To).
 
-These are the main features of *WPDK*:
+These are the main features of WPDK:
 
 * [Completely object oriented](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-is-completely-object-oriented)
 * [MVC pattern compliant](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-follows-mvc-pattern)
