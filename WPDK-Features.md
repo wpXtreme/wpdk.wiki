@@ -41,7 +41,7 @@ This is a key point. Because using this approach, *you can create a standard and
 
 The entire [wpXtreme ecosystem](https://wpxtre.me/) uses this *WPDK* feature to standardize user interface, and to create efficient and powerful results in all its WordPress creations.
 
-Go to the [WPDK How-To section](@ref page_howto), see how easy is creating and using a graphic control in your own code, get the source code that use this pattern, and customize it to your own needs.
+Go to the [[WPDK How-Tos]] section], see how easy is creating and using a graphic control in your own code, get the source code that use this pattern, and customize it to your own needs.
 
 ### WPDK useful classes and helpers
 
