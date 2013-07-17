@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td width="100%">[[Home]]</td>
-<td>[[Overview]]</td>
+<td nowrap>[[Overview]]</td>
 <td nowrap>[[WPDK features]]</td>
 </tr>
 </table>
@@ -26,7 +26,7 @@ You can get all documentation you need about *WPDK* framework through your PHP I
 <table>
 <tr>
 <td width="100%">[[Home]]</td>
-<td>[[Overview]]</td>
-<td>[[WPDK features]]</td>
+<td nowrap>[[Overview]]</td>
+<td nowrap>[[WPDK features]]</td>
 </tr>
 </table>
