@@ -1,3 +1,12 @@
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[Installing WPDK in your WordPress environment]]</td>
+<td nowrap>[[How to write a WordPress plugin with full WPDK support]] &raquo; </td>
+</tr>
+</table>
+
+
 Here you can find a set of examples and how-tos about *WPDK* in action into a WordPress environment.
 
 Any example and/or how-to is available to anyone through GitHub interface. If you want to download and use these examples in your environment, you naturally have to install *WPDK* first: please [follow these rules](@ref page_install) to do that.
@@ -69,3 +78,11 @@ Please follow these instructions to see this how-to in action in your WordPress 
 4. Copy the entire `wpdk-sample-plugin-2-master` folder in the `wp-content/plugins` directory of your WordPress environment.
 5. Activate the plugin in your WordPress administration area: a new `WPDK Plug#2` menu item will appear in the main navigation menu at the left side of the screen, with an icon at the left, and two related submenu items. Click them to see result.
 6. The source code of this plugin is well documented, and can be an easy starting point for your develop with *WPDK*.
+
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[Installing WPDK in your WordPress environment]]</td>
+<td nowrap>[[How to write a WordPress plugin with full WPDK support]] &raquo; </td>
+</tr>
+</table
