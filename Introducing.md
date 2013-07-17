@@ -2,18 +2,18 @@ Welcome to the official documentation of **WPDK**.
 
 *WPDK* is the acronym of **WordPress Development Kit**. It is a *PHP framework* written for WordPress environment, that improves WordPress kernel and enhances its base functions and classes. The primary goal of *WPDK* is **to make productive, solid and easy to maintain the creation and the evolution of your plugins and themes**.
 
-If you want to read an overview of *WPDK* and its purpose, please [click here](@ref page_overview).
+If you want to read an overview of *WPDK* and its purpose, please [click here](Overview).
 
-If you want to see examples and how-to about *WPDK* in action, please [click here](@ref page_howto).
+If you want to see examples and how-to about *WPDK* in action, please [click here](How To).
 
 These are the main features of *WPDK*:
 
-* **Completely object oriented** - [read more](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-is-completely-object-oriented)
-* **MVC pattern compliant** - [read more](@ref section_mvc_compliant)
-* **Graphic Controls that are easy to use and customize** - [read more](@ref section_cla) 
-* **Internal help and documentation in PHPDoc format compatible to Doxygen syntax** - [read more](@ref section_help_doxygen)
-* **Availability of tons of useful classes and helpers for enhancing your WordPress creations** - [read more](@ref section_tons_classes)
-* **Autoloading internal infrastructure of the sole PHP source code involved in the single HTTP transaction** - [read more](@ref section_autoload)
+* [Completely object oriented](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-is-completely-object-oriented)
+* [MVC pattern compliant](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-follows-mvc-pattern)
+* [Graphic Controls that are easy to use and customize](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-has-all-graphic-controls-you-need) 
+* [Internal help and documentation in PHPDoc format compatible to Doxygen syntax](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#full-doxygen-compatibility-of-wpdk-documentation)
+* [Availability of tons of useful classes and helpers for enhancing your WordPress creations](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-useful-classes-and-helpers)
+* [Autoloading internal infrastructure of the sole PHP source code involved in the single HTTP transaction](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-embeds-object-autoloading)
 
 Using *WPDK* framework in your WordPress creations, these are the main advantages and facilities you will have:
 
@@ -23,7 +23,7 @@ Using *WPDK* framework in your WordPress creations, these are the main advantage
 
 * **Your WordPress develop becomes more solid**, thanks to internal structure of *WPDK*: using your preferred IDE ( PHPStorm, Eclipse, Netbeans, ecc. ), the object oriented pattern of *WPDK* allows smart intellisense, and the internal documentation written in PHPDoc format allows you full and direct help inline during develop.
 
-* **Your WordPress develop becomes enjoyable**, because of the improving of WordPress UI, that makes pleasant the user experience of your WordPress creations. But especially because *you can quickly get efficient and powerful results*. See the [WPDK how to](@ref page_howto) for demos, or [take a look to wpXtreme plugins](https://wpxtre.me/), all developed using the *WPDK* technology.
+* **Your WordPress develop becomes enjoyable**, because of the improving of WordPress UI, that makes pleasant the user experience of your WordPress creations. But especially because *you can quickly get efficient and powerful results*. See the [WPDK how to](How To) for demos, or [take a look to wpXtreme plugins](https://wpxtre.me/), all developed using the *WPDK* technology.
 
 * **Your WordPress creations becomes easy to maintain**, thanks to object oriented internal infrastructure, and *MVC pattern* compatibility. Encapsulation, inheritance, physical separation between model and view in your develop approach: all these facts make clearer, more readable and easier to maintain all your WordPress creations.
 
