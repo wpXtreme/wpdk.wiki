@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td width="100%">[[Home]]</td>
-<td>[[Overview]]</td>
+<td nowrap>[[Overview]] &raquo;</td>
 </tr>
 </table>
 
@@ -39,6 +39,6 @@ Using *WPDK* framework in your WordPress creations, these are the main advantage
 <table>
 <tr>
 <td width="100%">[[Home]]</td>
-<td>[[Overview]]</td>
+<td nowrap>[[Overview]] &raquo;</td>
 </tr>
 </table>
