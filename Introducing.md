@@ -1,7 +1,7 @@
 <table style="width:100%">
 <tr>
 <td>[[Home]]</td>
-<td>[[Overview]]</td>
+<td width="100%">[[Overview]]</td>
 </tr>
 </table>
 
