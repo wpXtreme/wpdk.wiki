@@ -1,4 +1,4 @@
-<table width="100%">
+<table style="width:100%">
 <tr>
 <td>[[Home]]</td>
 <td>[[Overview]]</td>
