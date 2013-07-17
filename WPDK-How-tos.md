@@ -85,4 +85,4 @@ Please follow these instructions to see this how-to in action in your WordPress 
 <td nowrap> &laquo; [[Installing WPDK in your WordPress environment]]</td>
 <td nowrap>[[How to write a WordPress plugin with full WPDK support]] &raquo; </td>
 </tr>
-</table
+</table>
