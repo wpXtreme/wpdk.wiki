@@ -618,7 +618,7 @@ In `admin` method, you can insert all code your plugin needs to execute in the a
 
 ### WPDK autoloading technology
 
-This is a basic guide, that shows you how to develop your plugin in order to made it full compatible with all *WPDK* features. To make use of powerful *WPDK autoloading technology*, see [the How-To section](@ref page_howto) for examples of use of this technology integrated in this plugin model.
+This is a basic guide, that shows you how to develop your plugin in order to made it full compatible with all *WPDK* features. To make use of powerful *WPDK autoloading technology*, see [the How-To section](WPDK How-tos) for examples of use of this technology integrated in this plugin model.
 
 <table>
 <tr>
