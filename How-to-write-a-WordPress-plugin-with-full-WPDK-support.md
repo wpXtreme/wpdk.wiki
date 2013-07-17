@@ -10,6 +10,7 @@ Your first step is defining the main class of your WordPress plugin, your *plugi
 
 In the root directory of your plugin, create a file named `testplugin.php`. Inside this file, insert the WordPress standard comment for recognize this plugin, and the definition of the main class:
 
+````php
     /**
       * Plugin Name: Test Plugin
       * Plugin URI: http://your-domain.com
@@ -29,6 +30,7 @@ In the root directory of your plugin, create a file named `testplugin.php`. Insi
       }
     }
 
+````
 Please note the declaration of a class named `TestPlugin`, that extends `WPDKWordPressPlugin` class. We have to deepen the behaviour of the `WPDKWordPressPlugin` class, because your main class inherits all things it needs directly from it.
 
 The `WPDKWordPressPlugin` class is one of the most important class of the whole *WPDK framework*. It encapsulates all init procedures for a plugin, and provides the fundamental startup of a plugin in order to make it full compatible with the WPDK standard. You rarely (never) instantiate `WPDKWordPressPlugin` object directly. Instead, you instantiate subclasses of the `WPDKWordPressPlugin` class.
