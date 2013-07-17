@@ -5,6 +5,8 @@
 </tr>
 </table>
 
+[[_TOS_]]
+
 Writing a WordPress plugin with full *WPDK* support means using all the *WPDK* features in your code to create a solid product, that is fast to execute, and easy to maintain and evolve.
 
 For reaching this goal, you have to follow some simple rules and you have to use some simple tricks in your source code. All of them are described in this page, step by step. If you don't follow them, you can anyway use *WPDK* for specific tasks; but you loose all the major gains *WPDK* is ready to give you.
