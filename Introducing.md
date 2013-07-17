@@ -8,7 +8,7 @@ If you want to see examples and how-to about *WPDK* in action, please [click her
 
 These are the main features of *WPDK*:
 
-* **Completely object oriented** - [read more](@ref section_object_oriented)
+* **Completely object oriented** - [read more](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-is-completely-object-oriented)
 * **MVC pattern compliant** - [read more](@ref section_mvc_compliant)
 * **Graphic Controls that are easy to use and customize** - [read more](@ref section_cla) 
 * **Internal help and documentation in PHPDoc format compatible to Doxygen syntax** - [read more](@ref section_help_doxygen)
