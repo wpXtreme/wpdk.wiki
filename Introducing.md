@@ -1,5 +1,5 @@
 | Back     | Previous            | Next            |
-| ---------|:-------------------:|----------------:|  
+| ---------|--------------------:|----------------:|  
 | [[Home]] |                     | [[Overview]]    |
 
 ### Welcome to the official documentation of **WPDK**.
