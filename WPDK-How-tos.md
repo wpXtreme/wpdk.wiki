@@ -84,5 +84,6 @@ Please follow these instructions to see this how-to in action in your WordPress 
 <td width="100%">[[Home]]</td>
 <td nowrap> &laquo; [[Installing WPDK in your WordPress environment]]</td>
 <td nowrap>[[How to write a WordPress plugin with full WPDK support]] &raquo; </td>
+<td nowrap><a href="#top">top</a></td>
 </tr>
 </table>
