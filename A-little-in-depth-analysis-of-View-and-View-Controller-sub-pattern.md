@@ -10,7 +10,7 @@ In MVC pattern, there is a separation between model and its views. In pure patte
 
 WPDK implements this pattern by the use of two fundamental classes, that a developer can (have to) specialize extending them with its own needs: `WPDKView`, and `WPDKViewController` classes.
 
-`WPDKViewController` class exposes methods and properties to manage the whole *HTML* display into the work area of WordPress Administration Screen. Upon request, it provides a view that can be displayed or interacted with. Often, this view is the root view for a more complex hierarchy of views, implemented by specialized instances of `WPDKView` class. The view controller acts as the central coordinating agent for the view hierarchy, handling exchanges between the views and any relevant controller or data objects.
+`WPDKViewController` class exposes methods and properties to manage the whole HTML display into the work area of WordPress Administration Screen. Upon request, it provides a view that can be displayed or interacted with. Often, this view is the root view for a more complex hierarchy of views, implemented by specialized instances of `WPDKView` class. The view controller acts as the central coordinating agent for the view hierarchy, handling exchanges between the views and any relevant controller or data objects.
 
 ![View Controller Schema](http://wpxtreme.github.io/wpdk/documentation/images/view-controller.png)
 
@@ -105,9 +105,24 @@ In this way, instead, your HTML markup is:
 
 Your custom content is now wrap into a `div` or your view if you prefer.
 
+Why using this complexity? For `WPDKView` class, to encapsulate specialized behaviours *that can be reusable anywhere*, simply creating a new instance of the specialized `WPDKView` class that implements them.
+For `WPDKViewController` class, to centralize handling of low-level HTML into the whole work area of WordPress Administration Screen; you don't need to create everytime by hand all the `<div></div>` parts of your HTML view into the work area: simply set your own specific HTML content overriding `display` method, and then call it, if necessary.
 
+Moreover the `WPDKView` expose several useful method as:
 
-Why using this complexity? For `WPDKView` class, to encapsulate specialized behaviours *that can be reusable anywhere*, simply creating a new instance of the specialized `WPDKView` class that implements them. For `WPDKViewController` class, to centralize handling of low-level *HTML* into the whole work area of WordPress Administration Screen; you don't need to create everytime by hand all the `<div></div>` parts of your *HTML* view into the work area: simply set your own specific *HTML* content overriding `display` method, and then call it, if necessary.
+```php
+<?php
+
+/* Get HTML markup from a view */
+$html = $view->html();
+
+/* Display HTML markup from a view */
+$view->display();
+
+/* Add a sub view; manage hierarchy of views */
+$view->addSubview( $second_view );
+
+```
 
 To see how all this theory turns to action, go to [WPDK How-To](WPDK How-tos) and get the source code that use this pattern.
 
