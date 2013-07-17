@@ -1,6 +1,6 @@
 ### TABLE OF CONTENTS
 
-* [Introducing]
+* [Introducing](Introducing)
 * Overview
 * WPDK features
 * A little in-depth analysis of View and View Controller sub-pattern
