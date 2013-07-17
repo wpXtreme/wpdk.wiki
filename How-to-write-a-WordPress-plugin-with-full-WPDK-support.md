@@ -53,10 +53,15 @@ exactly where you want ( in WordPress front end, in WordPress admin area, in bot
 
 When WordPress loads your plugin through this file, this class have also to be engaged, through the line:
 
+```php
+<?php
     $GLOBALS['TestPlugin'] = new TestPlugin();
+```
 
 that you have to put at the end of the class definition. In this way, your plugin becomes up and running, obviously if it was previously activated. Now our test code becomes this:
 
+```php
+<?php
     /**
       * Plugin Name: Test Plugin
       * Plugin URI: http://your-domain.com
@@ -87,6 +92,7 @@ that you have to put at the end of the class definition. In this way, your plugi
     }
 
     $GLOBALS['TestPlugin'] = new TestPlugin();
+````
 
 Please note that creating an instance of `TestPlugin` class *does not mean activating the whole plugin into the WordPress environment*. The physical activation of plugin is as usual demanded to normal WordPress flow.
 
@@ -117,17 +123,23 @@ In addition, *WPDK framework* also provides a `database` folder reference:
 
 This filesystem tree is mapped into the following properties of the `TestPlugin` main class:
 
+```php
+<?php
     $this->path
     $this->classesPath
     $this->databasePath
+```
 
 In addition, you have also the following `http` URL properties:
 
+```php
+<?php
     $this->url
     $this->assetsURL
     $this->cssURL
     $this->imagesURL
     $this->javascriptURL
+```
 
 All of them are accessible through the instance of `TestPlugin` class you defined above.
 
@@ -139,6 +151,8 @@ The method `activation` of your `TestPlugin` class is invoked every time your pl
 
 To override this method and put all the code you need to execute whenever your plugin is activated, you have to declare it into `TestPlugin` class definition, in this way:
 
+```php
+<?php
 
     /**
       * Plugin Name: Test Plugin
@@ -175,6 +189,7 @@ To override this method and put all the code you need to execute whenever your p
     }
 
     $GLOBALS['TestPlugin'] = new TestPlugin();
+```
 
 In `activation` method you can insert the code your plugin eventually needs to execute in plugin activation phase.
 
@@ -184,6 +199,8 @@ The method `deactivation` of your `TestPlugin` class is invoked every time your 
 
 To override this method and put all the code you need to execute whenever your plugin is deactivated, you have to declare it into `TestPlugin` class definition, in this way:
 
+```php
+<?php
     /**
       * Plugin Name: Test Plugin
       * Plugin URI: http://your-domain.com
@@ -224,6 +241,7 @@ To override this method and put all the code you need to execute whenever your p
     }
 
     $GLOBALS['TestPlugin'] = new TestPlugin();
+```
 
 In `deactivation` method you can insert the code your plugin eventually needs to execute in plugin deactivation phase.
 
@@ -232,6 +250,9 @@ In `deactivation` method you can insert the code your plugin eventually needs to
 The method `loaded` of your `TestPlugin` class is invoked every time your plugin is loaded. Please note that **loading is not activation**: every single time this plugin is loaded by WordPress environment, this method will be invoked.
 
 To override this method and put all the code you need to execute whenever your plugin is loaded, you have to declare it into `TestPlugin` class definition, in this way:
+
+```php
+<?php
 
     /**
       * Plugin Name: Test Plugin
@@ -278,6 +299,7 @@ To override this method and put all the code you need to execute whenever your p
     }
 
     $GLOBALS['TestPlugin'] = new TestPlugin();
+```
 
 In `loaded` method you can insert the code your plugin eventually needs to execute in plugin loading.
 
@@ -288,6 +310,9 @@ The method `configuration` of your `TestPlugin` class is invoked every time your
 Here you can put all stuffs about the configuration of your plugin: for example, the load of current plugin configuration from WordPress DB; it is a commodity: you can perform the same task in another way. Nevertheless, it can be really useful for you to use this hook, because this method is always executed **AFTER the plugin has been fully loaded from WordPress environment**.
 
 To override this method and put all the code you need to execute whenever your plugin is loaded, you have to declare it into `TestPlugin` class definition, in this way:
+
+```php
+<?php
 
     /**
       * Plugin Name: Test Plugin
@@ -339,6 +364,7 @@ To override this method and put all the code you need to execute whenever your p
     }
 
     $GLOBALS['TestPlugin'] = new TestPlugin();
+```
 
 In `configuration` method you can insert the code your plugin eventually needs to execute about its configuration.
 
@@ -351,6 +377,9 @@ For example, with `_defines` method, you can insert the definition of all *PHP* 
 `_defines()` internal method has to be invoked in the `TestPlugin` constructor. It is not attached to any WordPress action.
 
 Your code, now:
+
+```php
+<?php
 
     /**
       * Plugin Name: Test Plugin
@@ -411,13 +440,16 @@ Your code, now:
     }
 
     $GLOBALS['TestPlugin'] = new TestPlugin( __FILE__ );
-
+```
 
 ### Writing code in your plugin specifically related to WordPress frontend
 
 The method `theme` of your `TestPlugin` class is called every time your plugin is loaded, after the invocation of `loaded` and `configuration` methods; but this calling happens **if, and only if, the web request is related to the front-end side of WordPress**: that is to say, not related in any way to the admin side of WordPress. Loading is not activation: every single time this plugin is loaded from WordPress environment, this method will be invoked.
 
 To override this method and put all the code you need to execute whenever your plugin is loaded, you have to declare it into `TestPlugin` class definition, in this way:
+
+```php
+<?php
 
     /**
       * Plugin Name: Test Plugin
@@ -483,6 +515,7 @@ To override this method and put all the code you need to execute whenever your p
     }
 
     $GLOBALS['TestPlugin'] = new TestPlugin( __FILE__ );
+```
 
 In `theme` method, you can insert all code your plugin needs to execute in the front-end area of your WordPress environment. For example, you can insert here the declaration of a specific class instance that handles all stuffs about front-end area. Or you can directly add here some specific hooks related to front-end WordPress filters, like `the_title` or `the_content`. This gives your plugin more readability and flow comprehension.
 
@@ -493,6 +526,9 @@ The method `admin` of your `TestPlugin` class is called every time your plugin i
 environment, this method will be invoked.
 
 To override this method and put all the code you need to execute whenever your plugin is loaded, you have to declare it into `TestPlugin` class definition, in this way:
+
+```php
+<?php
 
     /**
       * Plugin Name: Test Plugin
@@ -563,10 +599,11 @@ To override this method and put all the code you need to execute whenever your p
     }
 
     $GLOBALS['TestPlugin'] = new TestPlugin( __FILE__ );
+```
 
 In `admin` method, you can insert all code your plugin needs to execute in the admin area of your WordPress environment. For example, you can insert here the declaration of a specific class instance that handles all stuffs about admin area ( plugin main menu item creation, css and javascript enqueuing, ecc. ) . Or you can directly add here some specific hooks related to administration WordPress filters, like `menu_order` or `admin_head`.  This gives your plugin more readability and flow comprehension.
 
-### Introduction to available plugin enhancements 
+## Introduction to available plugin enhancements 
 
 ### WPDKWordPressAdmin class
 
