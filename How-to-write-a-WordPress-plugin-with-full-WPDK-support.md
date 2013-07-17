@@ -9,7 +9,7 @@ Writing a WordPress plugin with full *WPDK* support means using all the *WPDK* f
 
 For reaching this goal, you have to follow some simple rules and you have to use some simple tricks in your source code. All of them are described in this page, step by step. If you don't follow them, you can anyway use *WPDK* for specific tasks; but you loose all the major gains *WPDK* is ready to give you.
 
-First of all, you have to completely develop your plugin in an object oriented approach, extending some basic *WPDK* object. This is necessary not only for a better encapsulation of data, but also to make a full use of [WPDK autoloading technology](@ref section_autoload).
+First of all, you have to completely develop your plugin in an object oriented approach, extending some basic *WPDK* object. This is necessary not only for a better encapsulation of data, but also to make a full use of [WPDK autoloading technology](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#wpdk-autoloading-technology).
 
 Let's assume that you are creating a new WordPress plugin, named `Test Plugin`.
 
