@@ -8,3 +8,5 @@
 * [[WPDK How-tos]]
   * [Hello World! WordPress plugin using WPDK - the basic](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#hello-world-wordpress-plugin-using-wpdk---the-basic)
   * [Hello World! WordPress plugin using WPDK - intermediate](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#hello-world-wordpress-plugin-using-wpdk---intermediate)
+  * [Sample #1 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-1-of-wordpress-plugin-using-wpdk)
+  * [Sample #2 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-2-of-wordpress-plugin-using-wpdk)
