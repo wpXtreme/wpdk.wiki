@@ -11,26 +11,26 @@ Your first step is defining the main class of your WordPress plugin, your *plugi
 In the root directory of your plugin, create a file named `testplugin.php`. Inside this file, insert the WordPress standard comment for recognize this plugin, and the definition of the main class:
 
 ````php
-    /**
-      * Plugin Name: Test Plugin
-      * Plugin URI: http://your-domain.com
-      * Description: my WordPress plugin with full WPDK support
-      * Version: 1.0.0
-      * Author: You
-      * Author URI: http://your-domain.com
-      */
+/**
+ * Plugin Name: Test Plugin
+ * Plugin URI: http://your-domain.com
+ * Description: my WordPress plugin with full WPDK support
+ * Version: 1.0.0
+ * Author: You
+ * Author URI: http://your-domain.com
+*/
 
-    // Include WPDK framework - the root directory name of WPDK may be different.
-    // Please change the line below according to your environment.
-    require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+// Include WPDK framework - the root directory name of WPDK may be different.
+// Please change the line below according to your environment.
+require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
 
-    // Define of include your main plugin class
-    if( !class_exists( 'TestPlugin' ) ) {
-      class TestPlugin extends WPDKWordPressPlugin {
-      }
-    }
-
+// Define of include your main plugin class
+if( !class_exists( 'TestPlugin' ) ) {
+  class TestPlugin extends WPDKWordPressPlugin {
+  }
+}
 ````
+
 Please note the declaration of a class named `TestPlugin`, that extends `WPDKWordPressPlugin` class. We have to deepen the behaviour of the `WPDKWordPressPlugin` class, because your main class inherits all things it needs directly from it.
 
 The `WPDKWordPressPlugin` class is one of the most important class of the whole *WPDK framework*. It encapsulates all init procedures for a plugin, and provides the fundamental startup of a plugin in order to make it full compatible with the WPDK standard. You rarely (never) instantiate `WPDKWordPressPlugin` object directly. Instead, you instantiate subclasses of the `WPDKWordPressPlugin` class.
