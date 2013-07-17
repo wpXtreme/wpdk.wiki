@@ -1,4 +1,4 @@
-## WPDK is completely object oriented
+### WPDK is completely object oriented
 
 Any element of *WPDK* has been developed following **object oriented paradigm**, according to the current *PHP* model.
 
