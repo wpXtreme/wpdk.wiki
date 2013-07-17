@@ -5,7 +5,9 @@
 </tr>
 </table>
 
-[[_TOC_]]
+#### TOC
+
+* [[#Filesystem guideline]]
 
 Writing a WordPress plugin with full *WPDK* support means using all the *WPDK* features in your code to create a solid product, that is fast to execute, and easy to maintain and evolve.
 
