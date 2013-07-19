@@ -10,6 +10,7 @@
   * [Hello World! WordPress plugin using WPDK - intermediate](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#hello-world-wordpress-plugin-using-wpdk---intermediate)
   * [Sample #1 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-1-of-wordpress-plugin-using-wpdk)
   * [Sample #2 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-2-of-wordpress-plugin-using-wpdk)
+  * [Sample #3 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-3-of-wordpress-plugin-using-wpdk)
 * [[How to write a WordPress plugin with full WPDK support]]
   * [Filesystem guideline](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#filesystem-guideline)
   * [Useful assets](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#useful-assets)
