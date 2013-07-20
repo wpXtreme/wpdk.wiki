@@ -21,5 +21,4 @@
   * [Commodity](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#commodity)
   * [Writing code in your plugin specifically related to WordPress frontend](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#writing-code-in-your-plugin-specifically-related-to-wordpress-frontend)
   * [Writing code in your plugin specifically related to WordPress admin area](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#writing-code-in-your-plugin-specifically-related-to-wordpress-admin-area)
-  * [WPDKWordPressAdmin class](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#wpdkwordpressadmin-class)
-  * [WPDK autoloading technology](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#wpdk-autoloading-technology)
+  * [Introduction to available plugin enhancements](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#introduction-to-available-plugin-enhancements)
