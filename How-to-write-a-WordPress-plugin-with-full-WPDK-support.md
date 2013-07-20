@@ -115,7 +115,7 @@ In order to get all benefits from *WPDK framework* we suggest you to use a stand
   * classes/
   * localization/
 
-### Useful assets
+#### Useful assets
 
 In addition, *WPDK framework* also provides a `database` folder reference:
 
@@ -148,7 +148,7 @@ In addition, you have also the following `http` URL properties:
     $this->javascriptURL
 ```
 
-All of them are accessible through the instance of `TestPlugin` class you defined above.
+All of these properties are accessible through the instance of `TestPlugin` class you defined above.
 
 > **Remember that mapping is not dynamic!** Paths are not dynamically extracted from your own folder tree; for obvious reasons, all filesystem properties have a constant init. `$this->cssURL`, for example, is always equal to `trailingslashit( plugin_dir_url( $main_file ) ) . "css/";`.
 
@@ -610,15 +610,15 @@ To override this method and put all the code you need to execute whenever your p
 
 In `admin` method, you can insert all code your plugin needs to execute in the admin area of your WordPress environment. For example, you can insert here the declaration of a specific class instance that handles all stuffs about admin area ( plugin main menu item creation, css and javascript enqueuing, ecc. ) . Or you can directly add here some specific hooks related to administration WordPress filters, like `menu_order` or `admin_head`.  This gives your plugin more readability and flow comprehension.
 
-## Introduction to available plugin enhancements 
+### Introduction to available plugin enhancements 
 
-### WPDKWordPressAdmin class
+#### WPDKWordPressAdmin class
 
 WPDK has another most important class that encapsulates tasks to perform in the admin side of WordPress: `WPDKWordPressAdmin`. See related documentation or [the How-To section](WPDK How-tos) for all details.
 
-### WPDK autoloading technology
+#### WPDK autoloading technology
 
-This is a basic guide, that shows you how to develop your plugin in order to made it full compatible with all WPDK features. To make use of powerful *WPDK autoloading technology*, see [the How-To section](WPDK How-tos) for examples of use of this technology integrated in this plugin model.
+This guide shows you the basic how-to for developing your plugin in order to made it full compatible with all WPDK features. To make use of powerful *WPDK autoloading technology*, see [the How-To section](WPDK How-tos) for examples of use of this technology integrated in this plugin model.
 
 <table>
 <tr>
