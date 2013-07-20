@@ -8,10 +8,10 @@
 * [[WPDK How-tos]]
   * [Hello World! WordPress plugin using WPDK - the basic](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#hello-world-wordpress-plugin-using-wpdk---the-basic)
   * [Hello World! WordPress plugin using WPDK - intermediate](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#hello-world-wordpress-plugin-using-wpdk---intermediate)
-  * [Sample #1 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-1-of-wordpress-plugin-using-wpdk)
-  * [Sample #2 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-2-of-wordpress-plugin-using-wpdk)
-  * [Sample #3 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-3-of-wordpress-plugin-using-wpdk)
-* [[How to write a WordPress plugin with full WPDK support]]
+  * [Sample #1 of WordPress plugin using WPDK - two submenu item connected to simple view-controllers ](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-1-of-wordpress-plugin-using-wpdk)
+  * [Sample #2 of WordPress plugin using WPDK - shows all available WPDK graphic controls](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-2-of-wordpress-plugin-using-wpdk)
+  * [Sample #3 of WordPress plugin using WPDK - two submenu item connected to specialized view-controllers - example of plugin configuration handling](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-3-of-wordpress-plugin-using-wpdk)
+* [[How to write a WordPress plugin with full WPDK support - The step by step guide]]
   * [Filesystem guideline](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#filesystem-guideline)
   * [Useful assets](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#useful-assets)
   * [Plugin activation](https://github.com/wpXtreme/wpdk/wiki/How-to-write-a-WordPress-plugin-with-full-WPDK-support#plugin-activation)
