@@ -103,7 +103,7 @@ In this way, instead, your HTML markup will be:
 </div>
 ```
 
-Your custom content is now `wrap into a <div>`, or into your view, if you prefer.
+Your custom content is now *wrap into a `<div>`*, or into your view, if you prefer.
 
 Why using this complexity? For `WPDKView` class, to encapsulate specialized behaviours *that can be reusable anywhere*, simply creating a new instance of the specialized `WPDKView` class that implements them.
 For `WPDKViewController` class, to centralize handling of low-level HTML into the whole work area of WordPress Administration Screen; you don't need to create everytime by hand all the `<div></div>` parts of your HTML view into the work area: simply set your own specific HTML content overriding `display` method, and then call it, if necessary.
