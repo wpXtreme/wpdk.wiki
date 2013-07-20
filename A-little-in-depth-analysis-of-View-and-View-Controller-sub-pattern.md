@@ -42,7 +42,7 @@ class FirstViewController extends WPDKViewController {
 }
 ```
 
-In this way you get the follow HTML markup:
+In this way you get the following HTML markup:
 
 ```html
 <div class="wpdk-view wrap clearfix" id="first-view-controller-view-root" data-type="wpdk-view">
@@ -55,7 +55,7 @@ In this way you get the follow HTML markup:
 Your content
 ```
 
-As you see from above example, your content is out of any `div` container.
+As you see from above example, _Your content_, set into `display` method, is out of any `div` container.
 
 ### 2. Create your custom `WPDKView`
 
@@ -90,7 +90,7 @@ class CustomView extends WPDKView {
 }
 ```
 
-In this way, instead, your HTML markup is:
+In this way, instead, your HTML markup will be:
 
 ```html
 <div class="wpdk-view clearfix wpdk-header-view clearfix" id="second-view-controller-header-view" data-type="wpdk-view">
@@ -103,12 +103,12 @@ In this way, instead, your HTML markup is:
 </div>
 ```
 
-Your custom content is now wrap into a `div` or your view if you prefer.
+Your custom content is now `wrap into a <div>`, or into your view, if you prefer.
 
 Why using this complexity? For `WPDKView` class, to encapsulate specialized behaviours *that can be reusable anywhere*, simply creating a new instance of the specialized `WPDKView` class that implements them.
 For `WPDKViewController` class, to centralize handling of low-level HTML into the whole work area of WordPress Administration Screen; you don't need to create everytime by hand all the `<div></div>` parts of your HTML view into the work area: simply set your own specific HTML content overriding `display` method, and then call it, if necessary.
 
-Moreover the `WPDKView` expose several useful method as:
+Moreover, the `WPDKView` exposes several useful methods as:
 
 ```php
 <?php
