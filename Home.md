@@ -11,6 +11,7 @@
   * [Sample #1 of WordPress plugin using WPDK - two submenu item connected to simple view-controllers ](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-1-of-wordpress-plugin-using-wpdk)
   * [Sample #2 of WordPress plugin using WPDK - shows all available WPDK graphic controls](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-2-of-wordpress-plugin-using-wpdk)
   * [Sample #3 of WordPress plugin using WPDK - two submenu item connected to specialized view-controllers - example of plugin configuration handling](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-3-of-wordpress-plugin-using-wpdk)
+  * [Sample #4 of WordPress plugin using WPDK - full object oriented WordPress plugin with all features of sample #3](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-4-of-wordpress-plugin-using-wpdk)
 * [[The step by step guide to writing a WordPress plugin with full WPDK support]]
   * [Filesystem guideline](https://github.com/wpXtreme/wpdk/wiki/The-step-by-step-guide-to-writing-a-WordPress-plugin-with-full-WPDK-support#filesystem-guideline)
   * [Plugin activation](https://github.com/wpXtreme/wpdk/wiki/The-step-by-step-guide-to-writing-a-WordPress-plugin-with-full-WPDK-support#plugin-activation)
