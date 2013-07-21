@@ -11,12 +11,12 @@ Here you can find a set of examples and how-tos about WPDK in action into a Word
 
 Any example and/or how-to is available to anyone through GitHub interface. If you want to download and use these examples in your environment, you naturally have to install WPDK first: please [follow these rules](Installing WPDK in your WordPress environment) to do that.
 
-* Hello World! WordPress plugin using WPDK - the basic
-* Hello World! WordPress plugin using WPDK - intermediate
-* Sample #1 of WordPress plugin using WPDK - two submenu item connected to simple view-controllers 
-* Sample #2 of WordPress plugin using WPDK - shows all available *WPDK graphic controls* 
-* Sample #3 of WordPress plugin using WPDK - two submenu item connected to specialized view-controllers - example of plugin configuration handling
-* Sample #4 of WordPress plugin using WPDK - full object oriented WordPress plugin with all features of sample #3
+* [Hello World! WordPress plugin using WPDK - the basic](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#hello-world-wordpress-plugin-using-wpdk---the-basic)
+* [Hello World! WordPress plugin using WPDK - intermediate](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#hello-world-wordpress-plugin-using-wpdk---intermediate)
+* [Sample #1 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-1-of-wordpress-plugin-using-wpdk) - two submenu item connected to simple view-controllers 
+* [Sample #2 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-2-of-wordpress-plugin-using-wpdk) - shows all available *WPDK graphic controls* 
+* [Sample #3 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-3-of-wordpress-plugin-using-wpdk) - two submenu item connected to specialized view-controllers - example of plugin configuration handling
+* [Sample #4 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-4-of-wordpress-plugin-using-wpdk) - full object oriented WordPress plugin with all features of sample #3
 
 ### Hello World! WordPress plugin using WPDK - the basic
 
