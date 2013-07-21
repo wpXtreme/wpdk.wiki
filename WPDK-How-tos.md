@@ -16,7 +16,7 @@ Any example and/or how-to is available to anyone through GitHub interface. If yo
 * Sample #1 of WordPress plugin using WPDK - two submenu item connected to simple view-controllers 
 * Sample #2 of WordPress plugin using WPDK - shows all available *WPDK graphic controls* 
 * Sample #3 of WordPress plugin using WPDK - two submenu item connected to specialized view-controllers - example of plugin configuration handling
-
+* Sample #4 of WordPress plugin using WPDK - full object oriented WordPress plugin with all features of sample #3
 
 ### Hello World! WordPress plugin using WPDK - the basic
 
@@ -92,11 +92,32 @@ This how-to is the third sample of a WordPress plugin developed using WPDK. This
 
 Please follow these instructions to see this how-to in action in your WordPress environment.
 
-1. If not already done, install WPDK in your environment - please [follow these rules](@ref page_install) to do that.
+1. If not already done, install WPDK in your environment - please [follow these rules](Installing WPDK in your WordPress environment) to do that.
 2. Download the zip of this how-to from official GitHub repository [clicking here](https://github.com/wpXtreme/wpdk-sample-plugin-3).
 3. Unzip this how-to. You will have its root directory named `wpdk-sample-plugin-3-master`
 4. Copy the entire `wpdk-sample-plugin-3-master` folder in the `wp-content/plugins` directory of your WordPress environment.
 5. Activate the plugin in your WordPress administration area: a new `WPDK Plug#3` menu item will appear in the main navigation menu at the left side of the screen, with an icon at the left, and two related submenu items. Click them to see result.
+6. The source code of this plugin is well documented, and can be an easy starting point for your develop with WPDK.
+
+### Sample #4 of WordPress plugin using WPDK
+
+This how-to is the fourth sample of a WordPress plugin developed using WPDK. 
+
+The structure of this WordPress plugin is a little bit complex than all samples above. It is very close to the best way to develop a WordPress plugin with full *WPDK* support.
+
+These are the main characteristics of this plugin sample:
+
+* Full object oriented structure
+* The plugin main skeleton is encapsulated into `WPDKSamplePlugin4` class, defined into `wpdk-sample-plugin-4.php`. This class extends the basic *WPDK* class `WPDKWordPressPlugin`: please read [The step by step guide to writing a WordPress plugin with full WPDK support](https://github.com/wpXtreme/wpdk/wiki/The-step-by-step-guide-to-writing-a-WordPress-plugin-with-full-WPDK-support) to deepen the meaning and the scope of this fundamental *WPDK* class.
+* The behaviour of this plugin is totally equal to sample #3. You can read [here]() all the details. But the creation of plugin menu item in the main navigation menu is now embedded into `WPDKSamplePlugin4Admin` class, defined into `classes/admin/wpdk-sample-admin.php`. This class extends the basic *WPDK* class `WPDKWordPressAdmin`, that prepares some facilities and common action/filter hooks useful in all requests that involves administration area of WordPress. The creation of plugin menu items in WordPress admin area is one of the facility this class prepares for us.
+
+Please follow these instructions to see this how-to in action in your WordPress environment.
+
+1. If not already done, install WPDK in your environment - please [follow these rules](Installing WPDK in your WordPress environment) to do that.
+2. Download the zip of this how-to from official GitHub repository [clicking here](https://github.com/wpXtreme/wpdk-sample-plugin-4).
+3. Unzip this how-to. You will have its root directory named `wpdk-sample-plugin-4-master`
+4. Copy the entire `wpdk-sample-plugin-4-master` folder in the `wp-content/plugins` directory of your WordPress environment.
+5. Activate the plugin in your WordPress administration area: a new `WPDK Plug#4` menu item will appear in the main navigation menu at the left side of the screen, with an icon at the left, and two related submenu items. Click them to see result.
 6. The source code of this plugin is well documented, and can be an easy starting point for your develop with WPDK.
 
 <table>
