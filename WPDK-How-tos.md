@@ -157,7 +157,7 @@ The key of any element is a PHP file path related to internal files of project, 
 
 Lo! From now on, *WPDK autoloading technology* is enabled also in your source code. **Server will load and execute the sole source code related to the HTTP request incoming from client, ignoring all code not involved**.
 
-In this sample, you can see the full settings in the constructor and `_registerClasses` method of `WPDKSamplePlugin5` class, in main file `wpdk-sample-plugin-5.php`. You can consider this as an easy track for your own develop.
+In this sample, you can see these full settings in the constructor, and `_registerClasses` method, of `WPDKSamplePlugin5` class (stored in file `wpdk-sample-plugin-5.php`). You can consider this as an easy track for your own develop.
 
 Please follow these instructions to see this how-to in action in your WordPress environment.
 
