@@ -2,7 +2,7 @@
 <tr>
 <td width="100%">[[Home]]</td>
 <td nowrap> &laquo; [[Installing WPDK in your WordPress environment]]</td>
-<td nowrap>[[How to write a WordPress plugin with full WPDK support]] &raquo; </td>
+<td nowrap>[[The step by step guide to writing a WordPress plugin with full WPDK support]] &raquo; </td>
 </tr>
 </table>
 
@@ -136,7 +136,7 @@ In order to make full and better use of this technology in your plugin source co
 * all source code must be written in object oriented paradigm, i.e. must be embedded in a dedicated class.
 * one class - one file. Defining more classes in a single file is naturally possible, but in this way you can loose in performance.
 
-This plugin sample follows these rules. The way to implement *WPDK autoloading technology* in your source code is the same, and it is basically like this:
+This plugin sample follows these rules. The way to implement *WPDK autoloading technology* in your source code is basically like this:
 
 * remove from your source code all `(require|include)(_once)` related to the internal classes of your project.
 * create a private method in the main class of your plugin (the class that extends `WPDKWordPressPlugin`), in which you will insert the autoloading code. In this sample, the method is called `_registerClasses`.
@@ -172,7 +172,7 @@ Please follow these instructions to see this how-to in action in your WordPress 
 <tr>
 <td width="100%">[[Home]]</td>
 <td nowrap> &laquo; [[Installing WPDK in your WordPress environment]]</td>
-<td nowrap>[[How to write a WordPress plugin with full WPDK support]] &raquo; </td>
+<td nowrap>[[The step by step guide to writing a WordPress plugin with full WPDK support]] &raquo; </td>
 <td nowrap><a href="#top">top</a></td>
 </tr>
 </table>
