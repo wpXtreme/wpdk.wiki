@@ -120,6 +120,53 @@ Please follow these instructions to see this how-to in action in your WordPress 
 5. Activate the plugin in your WordPress administration area: a new `WPDK Plug#4` menu item will appear in the main navigation menu at the left side of the screen, with an icon at the left, and two related submenu items. Click them to see result.
 6. The source code of this plugin is well documented, and can be an easy starting point for your develop with WPDK.
 
+### Sample #5 of WordPress plugin using WPDK
+
+This how-to is the fifth, last sample of a WordPress plugin developed using WPDK. 
+
+This sample represents the best way to develop a WordPress plugin with full *WPDK* support. Because it embeds, or it is compliant to, all the main *WPDK* features.
+
+The behaviour of this plugin is totally equal to sample #4. You can read [here](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-4-of-wordpress-plugin-using-wpdk) all the details. The only sizable difference is the implementation of *WPDK autoloading technology* to the plugin source code, that deserves some additional notes.
+
+The entire *WPDK framework* uses *WPDK autoloading technology* described [here](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-embeds-object-autoloading). This technology is not restricted to *WPDK*; it can be used to any plugin that is developed with full *WPDK* support, extended to all your source code, and thus allowing it to gain the same *WPDK* advantages: the speed of loading and execution of your code can be up to 50% faster than normal file inclusion.
+
+In order to make full and better use of this technology in your plugin source code, these are the rules to follow:
+
+* all source code must be written in object oriented paradigm, i.e. must be embedded in a dedicated class.
+* one class - one file. Defining more classes in a single file is naturally possible, but in this way you can loose in performance.
+
+This plugin sample follows these rules. The way to implement *WPDK autoloading technology* in your source code is the same, and it is basically like this:
+
+* remove from your source code all `(require|include)(_once)` related to the internal classes of your project.
+* create a private method in the main class of your plugin (the class that extends `WPDKWordPressPlugin`), in which you will insert the autoloading code. In this sample, the method is called `_registerClasses`.
+* inside this method, build a simple array like this:
+```php
+$includes = array(
+      $this->classesPath . 'admin/wpdk-sample-admin.php'              => 'WPDKSamplePlugin5Admin',
+      $this->classesPath . 'config/wpdk-sample-configuration-vc.php'  => 'ControlsConfiguration5ViewController',
+      $this->classesPath . 'config/wpdk-sample-configuration.php'     => 'ControlsConfiguration5',
+      $this->classesPath . 'config/about-vc.php'                      => 'About5ViewController',
+      $this->classesPath . 'config/controls-configuration-view.php'   => 'ControlsConfiguration5View',
+      $this->classesPath . 'config/controls-settings.php'             => 'ControlsSettings5'
+    );
+```
+The key of any element is a PHP file path related to internal files of project, and is always expressed in absolute value. The related value for any key is the class name defined in the file. *If a file contains two or more classes, set them as an array*, like this: `array('firstclass', 'secondclass' ...)`
+* invoke the `registerAutoloadClass` method of `WPDKWordPressPlugin` class, with the array just created: this is the core method that physically enable autoloading
+* call `_registerClasses` method in the constructor of your main class, and **ensure this calling is ALWAYS the first thing your constructor does**, in order to avoid inconvenients.
+
+Lo! From now on, *WPDK autoloading technology* is enabled also in your source code. **Server will load and execute the sole source code related to the HTTP request incoming from client, ignoring all code not involved**.
+
+In this sample, you can see the full settings in the constructor and `_registerClasses` method of `WPDKSamplePlugin5` class, in main file `wpdk-sample-plugin-5.php`. You can consider this as an easy track for your own develop.
+
+Please follow these instructions to see this how-to in action in your WordPress environment.
+
+1. If not already done, install WPDK in your environment - please [follow these rules](Installing WPDK in your WordPress environment) to do that.
+2. Download the zip of this how-to from official GitHub repository [clicking here](https://github.com/wpXtreme/wpdk-sample-plugin-5).
+3. Unzip this how-to. You will have its root directory named `wpdk-sample-plugin-5-master`
+4. Copy the entire `wpdk-sample-plugin-5-master` folder in the `wp-content/plugins` directory of your WordPress environment.
+5. Activate the plugin in your WordPress administration area: a new `WPDK Plug#5` menu item will appear in the main navigation menu at the left side of the screen, with an icon at the left, and two related submenu items. Click them to see result.
+6. The source code of this plugin is well documented, and can be an easy starting point for your develop with WPDK.
+
 <table>
 <tr>
 <td width="100%">[[Home]]</td>
