@@ -17,6 +17,7 @@ Any example and/or how-to is available to anyone through GitHub interface. If yo
 * [Sample #2 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-2-of-wordpress-plugin-using-wpdk) - shows all available *WPDK graphic controls* 
 * [Sample #3 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-3-of-wordpress-plugin-using-wpdk) - two submenu item connected to specialized view-controllers - example of plugin configuration handling
 * [Sample #4 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-4-of-wordpress-plugin-using-wpdk) - full object oriented WordPress plugin with all features of sample #3
+* [Sample #5 of WordPress plugin using WPDK](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-5-of-wordpress-plugin-using-wpdk) - all features of sample #4, with *WPDK autoloading technology* enabled. The final sample.
 
 ### Hello World! WordPress plugin using WPDK - the basic
 
