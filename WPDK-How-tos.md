@@ -152,7 +152,7 @@ $includes = array(
     );
 ```
 The key of any element is a PHP file path related to internal files of project, and is always expressed in absolute value. The related value for any key is the class name defined in the file. *If a file contains two or more classes, set them as an array*, like this: `array('firstclass', 'secondclass' ...)`
-* invoke the `registerAutoloadClass` method of `WPDKWordPressPlugin` class, with the array just created: this is the core method that physically enable autoloading
+* invoke the `registerAutoloadClass` method of `WPDKWordPressPlugin` class, passing the array just created: `$this->registerAutoloadClass( $includes );`. This is the core method that physically enable autoloading of your code.
 * call `_registerClasses` method in the constructor of your main class, and **ensure this calling is ALWAYS the first thing your constructor does**, in order to avoid inconvenients.
 
 Lo! From now on, *WPDK autoloading technology* is enabled also in your source code. **Server will load and execute the sole source code related to the HTTP request incoming from client, ignoring all code not involved**.
