@@ -129,7 +129,7 @@ This sample represents the best way to develop a WordPress plugin with full *WPD
 
 The behaviour of this plugin is totally equal to sample #4. You can read [here](https://github.com/wpXtreme/wpdk/wiki/WPDK-How-tos#sample-4-of-wordpress-plugin-using-wpdk) all the details. The only sizable difference is the implementation of *WPDK autoloading technology* to the plugin source code, that deserves some additional notes.
 
-The entire *WPDK framework* uses *WPDK autoloading technology* described [here](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-embeds-object-autoloading). This technology is not restricted to *WPDK*; it can be used to any plugin that is developed with full *WPDK* support, extended to all your source code, and thus allowing it to gain the same *WPDK* advantages: the speed of loading and execution of your code can be up to 50% faster than normal file inclusion.
+The entire *WPDK framework* uses *WPDK autoloading technology* described [here](https://github.com/wpXtreme/wpdk/wiki/WPDK-Features#wpdk-embeds-object-autoloading). This technology is not restricted to *WPDK*; it can be used to any plugin that is developed with full *WPDK* support, and extended to all your source code; thus, you can gain in your own source code the same *WPDK* advantages: **the speed of loading and execution of your code can be up to 50% faster than normal file inclusion**.
 
 In order to make full and better use of this technology in your plugin source code, these are the rules to follow:
 
