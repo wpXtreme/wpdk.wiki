@@ -618,7 +618,7 @@ WPDK has another most important class that encapsulates tasks to perform in the 
 
 #### WPDK autoloading technology
 
-This guide shows you the basic how-to for developing your plugin in order to made it full compatible with all WPDK features. To make use of powerful *WPDK autoloading technology*, see [the How-To section](WPDK How-tos) for examples of use of this technology integrated in this plugin model.
+This guide shows you the basic how-to for developing your plugin in order to make it full compatible with all WPDK features. To make use of powerful *WPDK autoloading technology*, see [the How-To section](WPDK How-tos) for examples of use of this technology integrated in this plugin model.
 
 <table>
 <tr>
