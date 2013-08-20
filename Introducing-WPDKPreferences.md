@@ -20,3 +20,7 @@ The `WPDKPreferences` class replace the old `WPDKConfiguration` model. The new a
 > The above classes will be available from 1.1.3 WPDK release.
 
 This new architecture make easy to manage the plugin preferences and its UI.
+
+### Models
+To make the whole structure clearer and easier to built classes upon, a branch utility class `WPDKPreferencesBranch` has been added. This class is not mandatory, but is could be pretty useful.
+
