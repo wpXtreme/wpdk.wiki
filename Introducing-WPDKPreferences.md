@@ -24,3 +24,5 @@ This new architecture make easy to manage the plugin preferences and its UI.
 ### Models
 To make the whole structure clearer and easier to built classes upon, a branch utility class `WPDKPreferencesBranch` has been added. This class is not mandatory, but is could be pretty useful.
 
+![Model](https://f.cloud.github.com/assets/432181/993803/89663abe-09a1-11e3-819e-50d0863bfa34.png)
+
