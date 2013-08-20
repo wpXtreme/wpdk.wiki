@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td align="center" width="100%">**THIS DOCUMENTATION IS A DRAFT**</td>
+<td align="center" width="100%">**THIS DOCUMENTATION IS A DRAFT - v.1.1.3**</td>
 </tr>
 </table>
 
@@ -17,6 +17,6 @@ The `WPDKPreferences` class replace the old `WPDKConfiguration` model. The new a
 * `WPDKPreferencesViewController`
 * `WPDKPreferencesView`
 
-> The above class were available from 1.1.3 WPDK release.
+> The above classes will be available from 1.1.3 WPDK release.
 
 This new architecture make easy to manage the plugin preferences and its UI.
