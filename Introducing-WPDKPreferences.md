@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td align="center" width="100%">**THIS DOCUMENTATION IS A DRAFT - v.1.1.3**</td>
+<td align="center" width="100%">THIS DOCUMENTATION IS A DRAFT - v.1.1.3</td>
 </tr>
 </table>
 
