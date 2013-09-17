@@ -58,6 +58,7 @@ In addition to specific targeted objects, WPDK makes available a set of objects 
 
 * array manipulation - `WPDKArray`
 * crypting data - `WPDKCrypt`
+* colors - `WPDKColors`
 * local filesystem navigation - `WPDKFilesystem`
 * math functions - `WPDKMath`
 * basic WordPress screen content manipulation - `WPDKScreenHelp`

@@ -188,7 +188,7 @@ To override this method and put all the code you need to execute whenever your p
         }
 
         /* Called when the plugin is activate - only first time. */
-        function activation() {
+        public function activation() {
           /* To override. */
         }
 
@@ -235,12 +235,12 @@ To override this method and put all the code you need to execute whenever your p
         }
 
         /* Called when the plugin is activate - only first time. */
-        function activation() {
+        public function activation() {
           /* To override. */
         }
 
         /* Called when the plugin is deactivated. */
-        function deactivation() {
+        public function deactivation() {
           /* To override. */
         }
 
@@ -288,17 +288,17 @@ To override this method and put all the code you need to execute whenever your p
         }
 
         /* Called when the plugin is activate - only first time. */
-        function activation() {
+        public function activation() {
           /* To override. */
         }
 
         /* Called when the plugin is deactivated. */
-        function deactivation() {
+        public function deactivation() {
           /* To override. */
         }
         
         /* Called when the plugin is loaded. */
-        function loaded() {
+        public function loaded() {
           /* To override. */
         }
         
@@ -348,22 +348,22 @@ To override this method and put all the code you need to execute whenever your p
         }
 
         /* Called when the plugin is activate - only first time. */
-        function activation() {
+        public function activation() {
           /* To override. */
         }
 
         /* Called when the plugin is deactivated. */
-        function deactivation() {
+        public function deactivation() {
           /* To override. */
         }
         
         /* Called when the plugin is loaded. */
-        function loaded() {
+        public function loaded() {
           /* To override. */
         }
 
         /* Called when the plugin is fully loaded. */
-        function configuration() {
+        public function preferences() {
           /* To override. */    
         }
     
@@ -412,34 +412,34 @@ Your code, now:
 
           parent::__construct( $file );
 
-          $this->_defines();
+          $this->defines();
 
         }
 
         /**
           * Include the external file with my own defines
           */
-        private function _defines() {
+        private function defines() {
           include_once( 'defines.php' );
         }
 
         /* Called when the plugin is activate - only first time. */
-        function activation() {
+        public function activation() {
           /* To override. */
         }
 
         /* Called when the plugin is deactivated. */
-        function deactivation() {
+        public function deactivation() {
           /* To override. */
         }
         
         /* Called when the plugin is loaded. */
-        function loaded() {
+        public function loaded() {
           /* To override. */
         }
 
         /* Called when the plugin is fully loaded. */
-        function configuration() {
+        public function preferences() {
           /* To override. */    
         }
     
@@ -482,39 +482,39 @@ To override this method and put all the code you need to execute whenever your p
 
           parent::__construct( $file );
 
-          $this->_defines();
+          $this->defines();
 
         }
 
         /**
           * Include the external file with my own defines
           */
-        private function _defines() {
+        private function defines() {
           include_once( 'defines.php' );
         }
 
         /* Called when the plugin is activate - only first time. */
-        function activation() {
+        public function activation() {
           /* To override. */
         }
 
         /* Called when the plugin is deactivated. */
-        function deactivation() {
+        public function deactivation() {
           /* To override. */
         }
         
         /* Called when the plugin is loaded. */
-        function loaded() {
+        public function loaded() {
           /* To override. */
         }
 
         /* Called when the plugin is fully loaded. */
-        function configuration() {
+        public function preferences() {
           /* To override. */    
         }
 
         /* Called only if the web request is related to the front-end side of WordPress */
-        function theme() {
+        public function theme() {
           /* To override. */
         }
     
@@ -561,44 +561,44 @@ To override this method and put all the code you need to execute whenever your p
 
           parent::__construct( $file );
 
-          $this->_defines();
+          $this->defines();
 
         }
 
         /**
           * Include the external file with my own defines
           */
-        private function _defines() {
+        private function defines() {
           include_once( 'defines.php' );
         }
 
         /* Called when the plugin is activate - only first time. */
-        function activation() {
+        public function activation() {
           /* To override. */
         }
 
         /* Called when the plugin is deactivated. */
-        function deactivation() {
+       public  function deactivation() {
           /* To override. */
         }
         
         /* Called when the plugin is loaded. */
-        function loaded() {
+        public function loaded() {
           /* To override. */
         }
 
         /* Called when the plugin is fully loaded. */
-        function configuration() {
+        public function preferences() {
           /* To override. */    
         }
 
         /* Called only if the web request is related to the front-end side of WordPress */
-        function theme() {
+        public function theme() {
           /* To override. */
         }
 
         /* Called only if the web request is related to the admin side of WordPress */
-        function admin() {
+        public function admin() {
           /* To override. */
         }
     
