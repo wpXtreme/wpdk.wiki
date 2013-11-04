@@ -23,4 +23,4 @@
   * [Writing code in your plugin specifically related to WordPress frontend](https://github.com/wpXtreme/wpdk/wiki/The-step-by-step-guide-to-writing-a-WordPress-plugin-with-full-WPDK-support#writing-code-in-your-plugin-specifically-related-to-wordpress-frontend)
   * [Writing code in your plugin specifically related to WordPress admin area](https://github.com/wpXtreme/wpdk/wiki/The-step-by-step-guide-to-writing-a-WordPress-plugin-with-full-WPDK-support#writing-code-in-your-plugin-specifically-related-to-wordpress-admin-area)
   * [Introduction to available plugin enhancements](https://github.com/wpXtreme/wpdk/wiki/The-step-by-step-guide-to-writing-a-WordPress-plugin-with-full-WPDK-support#introduction-to-available-plugin-enhancements)
-* [[Shortcodes]]
+* [[Shortcodes]] :pill:
