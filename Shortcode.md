@@ -1,44 +1,77 @@
-## Sample
+## Overview
 
-```php
-<?php
-add_filter( 'mce_external_plugins', array($this, 'add_plugin' ) );  
-add_filter( 'mce_buttons_2', array($this, 'register_button' ) );  
+The WPDK makes available a very useful set of WordPress shortcodes.
 
-...
+### Users shortcode
 
-function add_plugin( $plugin_array ){
-  $plugin_array['shortcodes'] = get_template_directory_uri() . '/js/shortcodes.js';
-  return $plugin_array; 
-}
+In your posts, pages or custom post type you can use these shortcode to display a part of content only when an user is or not logged in. For instance:
 
-function register_button( $buttons ){
-  array_push( $buttons, "separator", "warning", "error", "notice", "important", "separator", "pullquote");
-  return $buttons;
-}
+```txt
+This content is visible to all user
+
+[wpdk_is_user_logged_in]
+This content is visibile for users logged in
+[/wpdk_is_user_logged_in]
 ```
 
-#### Javascript side
+likewise...
 
-```js
-/* Handles the theme's shortcode buttons in the TinyMCE editor */
-(function() {  
-  tinyMCE.create('tinyMCE.plugins.ShortCodes', {  
-    init : function(ed, url) {  
-      ed.addButton('warning', {  
-        title : ed.getLang('buttons.warning_title'),
-	image : url+'/buttons/warning.png',  
-	onclick : function() {  
-           ed.selection.setContent('[warning]' + ed.selection.getContent() + '[/warning]');  
-        }  
-    });
-},  
-  createControl : function(n, cm) {  
-    return null;  
-  }  
-});  
+```txt
+This content is visible to all user
 
-tinyMCE.PluginManager.add('shortcodes', tinyMCE.plugins.ShortCodes);  
+[wpdk_is_user_not_logged_in]
+This content is visibile for users NOT logged in
+[/wpdk_is_user_not_logged_in]
+```
 
-})();
+Starting from v1.3.1 release, we addressed several improvements to `[wpdk_is_user_logged_in]` in order to filter a specific users type.
+Now you can set some special attributes to limit the range of users logged.
+
+#### Attribute supported from 1.3.1
+
+* roles – A list of roles string, comma separated. Eg: administrator, subscriber
+* caps – A list of capabilities string, comma separated. Eg. read, level_0
+* emails – A list of emails string, comma separated. Eg. a.agima@commodore.com, c.sf@gmail.com
+* ids – A list of user id, comma separated. Eg. 12,13,14
+
+Let me show you some amazing examples:
+
+```txt
+[wpdk_is_user_logged_in roles='subscriber']
+This content is visibile for users logged in with role subscriber
+[/wpdk_is_user_logged_in]
+```
+
+```txt
+[wpdk_is_user_logged_in roles='subscriber' caps="adv_perm, adv_read"]
+This content is visibile for users logged in with role subscriber
+and capabilities "adv_perm" and "adv_read"
+[/wpdk_is_user_logged_in]
+```
+
+```txt
+[wpdk_is_user_logged_in emails='a.agima@commodore.com']
+This content is visibile for a single specified user (with email = a.agima@commodore.com)
+[/wpdk_is_user_logged_in]
+```
+
+and finally...
+
+```txt
+[wpdk_is_user_logged_in ids='14,15']
+This content is visibile for users with id 14 and 15
+[/wpdk_is_user_logged_in]
+```
+
+
+### Coder
+
+If you are a Githubber :) you’ll like also:
+
+```txt
+[wpdk_gist id="762771662"]
+
+or
+
+[wpdk_gist id="762771662" file="hello.php"]
 ```
