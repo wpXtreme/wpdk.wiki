@@ -1,3 +1,10 @@
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[Shortcodes]]</td>
+</tr>
+</table>
+
 ## Overview
 
 From release 1.3.1 WPDK introducing a new usefule class `WPDKGlyphIcons` to manage the Glyph Icons custom fonts.
@@ -26,9 +33,36 @@ WPDKGlyphIcons::display( WPDKGlyphIcons::ATTENTION );
 $html = WPDKGlyphIcons::html( WPDKGlyphIcons::ATTENTION );
 ```
 
-The `display` and `html` static method allow to set size and font
+The `display` and `html` static method allow to set size, color and tag:
 
+```php
+  /**
+   * Display the HTML markup for glyph icon
+   *
+   * @brief Glypho
+   *
+   * @param string $glypho Glyph icon code
+   * @param string $size   Optional. Size styles, eg: 16px
+   * @param string $color  Optional. Color style, eg: #c00
+   * @param string $tag    Optional. HTML tag, default 'i'.
+   *
+   * @return string
+   */
+  public static function display( $glypho, $size = '', $color = '', $tag = 'i' ) {}
+```
 
+For instance you can display an RED ATTENION in easy way:
+
+```php
+// Display the ATTENTION icon
+WPDKGlyphIcons::display( WPDKGlyphIcons::ATTENTION, '', '#f00' );
+
+// Or
+WPDKGlyphIcons::display( WPDKGlyphIcons::ATTENTION, '22px', '#f00' );
+
+// Or use <span /> instead <i/>
+WPDKGlyphIcons::display( WPDKGlyphIcons::ATTENTION, '22px', '#f00', 'span' );
+```
 
 ### Supported Glyphs
 

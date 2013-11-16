@@ -2,6 +2,7 @@
 <tr>
 <td width="100%">[[Home]]</td>
 <td nowrap> &laquo; [[WPDK How-tos]]</td>
+<td nowrap>[[Shortcodes]] &raquo;</td>
 </tr>
 </table>
 
