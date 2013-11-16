@@ -114,4 +114,9 @@ TRASH           = 'wpdk-icon-trash';
 UP_OPEN         = 'wpdk-icon-up-open';
 ```
 
-
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[Shortcodes]]</td>
+</tr>
+</table>

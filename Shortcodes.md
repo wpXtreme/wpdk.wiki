@@ -83,3 +83,11 @@ or
 
 [wpdk_gist id="762771662" file="hello.php"]
 ```
+
+<table>
+<tr>
+<td width="100%">[[Home]]</td>
+<td nowrap> &laquo; [[The step by step guide to writing a WordPress plugin with full WPDK support]]</td>
+<td nowrap>[[Glyphs-Icons]] &raquo; </td>
+</tr>
+</table>
