@@ -8,7 +8,7 @@
 ## Overview
 
 From release 1.3.1 WPDK introducing a new usefule class `WPDKGlyphIcons` to manage the Glyph Icons custom fonts.
-In the `/assets/fonts` folder tou can found a new WPDK Glyph Fonts:
+In the `/assets/fonts` folder you can found a new WPDK Glyph Fonts:
 
 ```
 wpdk-fonts.eot
