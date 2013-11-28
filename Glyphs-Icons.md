@@ -112,6 +112,21 @@ STAR_HALF       = 'wpdk-icon-star-half';
 STAR_HALF_ALT   = 'wpdk-icon-star-half-alt';
 TRASH           = 'wpdk-icon-trash';
 UP_OPEN         = 'wpdk-icon-up-open';
+EMO_HAPPY       = 'wpdk-icon-emo-happy';
+EMO_UNHAPPY     = 'wpdk-icon-emo-unhappy';
+CANCEL_CIRCLED  = 'wpdk-icon-cancel-circled';
+THUMBS_UP_ALT   = 'wpdk-icon-thumbs-up-alt';
+THUMBS_DOWN_ALT = 'wpdk-icon-thumbs-down-alt';
+THUMBS_UP       = 'wpdk-icon-thumbs-up';
+THUMBS_DOWN     = 'wpdk-icon-thumbs-down';
+COG             = 'wpdk-icon-cog';
+UP_BIG          = 'wpdk-icon-up-big';
+LEFT_BIG        = 'wpdk-icon-left-big';
+RIGHT_BIG       = 'wpdk-icon-right-big';
+OFF             = 'wpdk-icon-off';
+FACEBOOK        = 'wpdk-icon-facebook';
+APPLE           = 'wpdk-icon-apple';
+TWITTER         = 'wpdk-icon-twitter';
 ```
 
 <table>
