@@ -127,6 +127,7 @@ OFF             = 'wpdk-icon-off';
 FACEBOOK        = 'wpdk-icon-facebook';
 APPLE           = 'wpdk-icon-apple';
 TWITTER         = 'wpdk-icon-twitter';
+GOOGLE_PLUS     = 'wpdk-icon-gplus';
 ```
 
 <table>
