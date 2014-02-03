@@ -14,7 +14,7 @@ The WPDK makes available a very useful set of WordPress shortcodes.
 
 In your posts, pages or custom post type you can use these shortcode to display a part of content only when an user is or not logged in. For instance:
 
-```txt
+```
 This content is visible to all user
 
 [wpdk_is_user_logged_in]
@@ -24,7 +24,7 @@ This content is visibile for users logged in
 
 likewise...
 
-```txt
+```
 This content is visible to all user
 
 [wpdk_is_user_not_logged_in]
@@ -44,20 +44,20 @@ Now you can set some special attributes to limit the range of users logged.
 
 Let me show you some amazing examples:
 
-```txt
+```
 [wpdk_is_user_logged_in roles='subscriber']
 This content is visibile for users logged in with role subscriber
 [/wpdk_is_user_logged_in]
 ```
 
-```txt
+```
 [wpdk_is_user_logged_in roles='subscriber' caps="adv_perm, adv_read"]
 This content is visibile for users logged in with role subscriber
 and capabilities "adv_perm" and "adv_read"
 [/wpdk_is_user_logged_in]
 ```
 
-```txt
+```
 [wpdk_is_user_logged_in emails='a.agima@commodore.com']
 This content is visibile for a single specified user (with email = a.agima@commodore.com)
 [/wpdk_is_user_logged_in]
@@ -65,7 +65,7 @@ This content is visibile for a single specified user (with email = a.agima@commo
 
 and finally...
 
-```txt
+```
 [wpdk_is_user_logged_in ids='14,15']
 This content is visibile for users with id 14 and 15
 [/wpdk_is_user_logged_in]
@@ -76,7 +76,7 @@ This content is visibile for users with id 14 and 15
 
 If you are a Githubber :) you’ll like also:
 
-```txt
+```
 [wpdk_gist id="762771662"]
 
 or
