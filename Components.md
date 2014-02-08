@@ -1,3 +1,18 @@
+### Alert
+
+#### Load
+
+```php
+wp_enqueue_script( WPDKUIComponents::ALERT );
+wp_enqueue_style( WPDKUIComponents::ALERT );
+```
+
+#### Refresh
+
+```js
+$( document ).trigger( 'wpdk-alert' );
+```
+
 ### Tooltip
 
 #### Load
@@ -11,6 +26,15 @@ wp_enqueue_style( WPDKUIComponents::TOOLTIP );
 
 ```js
 $( document ).trigger( 'wpdk-tooltip' );
+```
+
+### Modal
+
+#### Load
+
+```php
+wp_enqueue_script( WPDKUIComponents::MODAL );
+wp_enqueue_style( WPDKUIComponents::MODAL );
 ```
 
 ### Popover
