@@ -27,3 +27,12 @@ wp_enqueue_style( WPDKUIComponents::POPOVER );
 ```js
 $( document ).trigger( 'wpdk-popover' );
 ```
+
+### Dynamic Table
+
+#### Load
+
+```php
+wp_enqueue_script( WPDKUIComponents::DYNAMIC_TABLE );
+wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
+```
