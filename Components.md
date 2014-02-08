@@ -1,13 +1,13 @@
 ## Alert
 
-### Load
+#### Load
 
 ```php
 wp_enqueue_script( WPDKUIComponents::ALERT );
 wp_enqueue_style( WPDKUIComponents::ALERT );
 ```
 
-### Refresh
+#### Refresh
 
 ```js
 $( document ).trigger( 'wpdk-alert' );
@@ -15,14 +15,14 @@ $( document ).trigger( 'wpdk-alert' );
 
 ## Tooltip
 
-### Load
+#### Load
 
 ```php
 wp_enqueue_script( WPDKUIComponents::TOOLTIP );
 wp_enqueue_style( WPDKUIComponents::TOOLTIP );
 ```
 
-### Refresh
+#### Refresh
 
 ```js
 $( document ).trigger( 'wpdk-tooltip' );
@@ -30,7 +30,7 @@ $( document ).trigger( 'wpdk-tooltip' );
 
 ## Modal
 
-### Load
+#### Load
 
 ```php
 wp_enqueue_script( WPDKUIComponents::MODAL );
@@ -39,14 +39,14 @@ wp_enqueue_style( WPDKUIComponents::MODAL );
 
 ## Popover
 
-### Load
+#### Load
 
 ```php
 wp_enqueue_script( WPDKUIComponents::POPOVER );
 wp_enqueue_style( WPDKUIComponents::POPOVER );
 ```
 
-### Refresh
+#### Refresh
 
 ```js
 $( document ).trigger( 'wpdk-popover' );
@@ -54,7 +54,7 @@ $( document ).trigger( 'wpdk-popover' );
 
 ## Dynamic Table
 
-### Load
+#### Load
 
 ```php
 wp_enqueue_script( WPDKUIComponents::DYNAMIC_TABLE );
