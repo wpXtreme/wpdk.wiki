@@ -17,7 +17,7 @@ The WPDK Components are extensions Javascript/CSS
 
 #### Dependences
 
-    Transition
+    Controls, Transition
 
 #### Load
 
@@ -65,8 +65,11 @@ No refresh needed
 
 **Back top [⬆](#TOC)**
 
-
 ## <a name="dynamic-table">Dynamic Table</a>
+
+#### Dependences
+
+    Controls
 
 #### Load
 
@@ -81,7 +84,7 @@ wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
 
 #### Dependences
 
-    Button, Transition
+    Controls, Button, Transition
 
 #### Load
 
@@ -96,7 +99,7 @@ wp_enqueue_style( WPDKUIComponents::MODAL );
 
 #### Dependences
 
-    Tooltip, Transition
+    Controls, Tooltip, Transition
 
 #### Load
 
@@ -117,6 +120,10 @@ $( document ).trigger( 'wpdk-popover' );
 
 > Autoload by `WPDKPreferencesViewController` for import/export process
 > At this time no `wpdk-preferences.css` is supported, see `wpdk-controls.css` for one line for preferences
+
+#### Dependences
+
+    Controls
 
 #### Load
 
