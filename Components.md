@@ -39,6 +39,8 @@ $( document ).trigger( 'wpdk-alert' );
 
 **Back top [⬆](#TOC)**
 
+-----------------------------------------------------------
+
 ## <a name="button">Button</a>
 
 > Manage button group
