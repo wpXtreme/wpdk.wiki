@@ -1,4 +1,4 @@
-The WPDK Components are extensions Javascript/CSS
+<a name="#TOP"></a>The WPDK Components are extensions Javascript/CSS
 
 * [Alert](#alert)
 * [Button](#button)
@@ -28,6 +28,8 @@ wp_enqueue_style( WPDKUIComponents::ALERT );
 ```js
 $( document ).trigger( 'wpdk-alert' );
 ```
+
+   **[[⬆]](#TOC)**
 
 ## <a name="button">Button</a>
 
