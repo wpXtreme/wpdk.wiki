@@ -54,6 +54,7 @@ wp_enqueue_style( WPDKUIComponents::BUTTON );
 
 **Back top [⬆](#TOC)**
 
+-----------------------------------------------------------
 
 ## <a name="controls">Controls</a>
 
@@ -78,6 +79,8 @@ No refresh needed
 
 **Back top [⬆](#TOC)**
 
+-----------------------------------------------------------
+
 ## <a name="dynamic-table">Dynamic Table</a>
 
 #### Dependences
@@ -93,6 +96,8 @@ wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
 
 **Back top [⬆](#TOC)**
 
+-----------------------------------------------------------
+
 ## <a name="modal">Modal</a>
 
 #### Dependences
@@ -107,6 +112,8 @@ wp_enqueue_style( WPDKUIComponents::MODAL );
 ```
 
 **Back top [⬆](#TOC)**
+
+-----------------------------------------------------------
 
 ## <a name="popover">Popover</a>
 
@@ -129,6 +136,8 @@ $( document ).trigger( 'wpdk-popover' );
 
 **Back top [⬆](#TOC)**
 
+-----------------------------------------------------------
+
 ## <a name="preferences">Preferences</a>
 
 > Autoload by `WPDKPreferencesViewController` for import/export process
@@ -146,6 +155,7 @@ wp_enqueue_script( WPDKUIComponents::PREFERENCES );
 
 **Back top [⬆](#TOC)**
 
+-----------------------------------------------------------
 
 ## <a name="progress">Progress</a>
 
@@ -167,7 +177,7 @@ wp_enqueue_style( WPDKUIComponents::PROGRESS );
 
 **Back top [⬆](#TOC)**
 
---
+-----------------------------------------------------------
 
 ## <a name="ribbonize">Ribbonize</a>
 
@@ -183,6 +193,8 @@ wp_enqueue_style( WPDKUIComponents::RIBBONIZE );
 ```
 
 **Back top [⬆](#TOC)**
+
+-----------------------------------------------------------
 
 ## <a name="tooltip">Tooltip</a>
 
@@ -200,6 +212,8 @@ $( document ).trigger( 'wpdk-tooltip' );
 ```
 
 **Back top [⬆](#TOC)**
+
+-----------------------------------------------------------
 
 ## <a name="transition">Transition</a>
 
