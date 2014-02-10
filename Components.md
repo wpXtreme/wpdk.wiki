@@ -79,3 +79,14 @@ $( document ).trigger( 'wpdk-popover' );
 wp_enqueue_script( WPDKUIComponents::DYNAMIC_TABLE );
 wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
 ```
+
+## Preferences
+
+> Autoload by `WPDKPreferencesViewController` for import/export process
+
+#### Load
+
+```php
+wp_enqueue_script( WPDKUIComponents::PREFERENCES );
+wp_enqueue_style( WPDKUIComponents::PREFERENCES );
+```
