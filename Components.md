@@ -52,6 +52,9 @@ wp_enqueue_style( WPDKUIComponents::BUTTON );
 
 > The WPDK core controls for swipe, locked controls, clear input, ...
 
+##### Lock controls
+![image](https://f.cloud.github.com/assets/432181/2125223/796b9958-924d-11e3-94aa-6c998d2d2787.png)
+
 #### Load
 
 ```php
