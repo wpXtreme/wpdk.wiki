@@ -5,5 +5,13 @@ The jQuery is manage by `WPDKjQuery` class in `wpdk.js` core Javascript.
 ### Data (time) picker
 
 ```js
-$( document ).trigger( 'wpdk-data-picker' );
+$( document ).trigger( 'wpdk-jquery-data-picker' );
+```
+
+*********
+
+### Tabs
+
+```js
+$( document ).trigger( 'wpdk-jquery-tabs' );
 ```
