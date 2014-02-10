@@ -31,7 +31,7 @@ wp_enqueue_style( WPDKUIComponents::ALERT );
 $( document ).trigger( 'wpdk-alert' );
 ```
 
-**[[⬆]](#TOC)**
+**Back top [⬆](#TOC)**
 
 ## <a name="button">Button</a>
 
@@ -44,6 +44,8 @@ wp_enqueue_script( WPDKUIComponents::BUTTON );
 wp_enqueue_style( WPDKUIComponents::BUTTON );
 ```
 
+**Back top [⬆](#TOC)**
+
 ## <a name="dynamic-table">Dynamic Table</a>
 
 #### Load
@@ -52,6 +54,8 @@ wp_enqueue_style( WPDKUIComponents::BUTTON );
 wp_enqueue_script( WPDKUIComponents::DYNAMIC_TABLE );
 wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
 ```
+
+**Back top [⬆](#TOC)**
 
 ## <a name="modal">Modal</a>
 
@@ -65,6 +69,8 @@ wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
 wp_enqueue_script( WPDKUIComponents::MODAL );
 wp_enqueue_style( WPDKUIComponents::MODAL );
 ```
+
+**Back top [⬆](#TOC)**
 
 ## <a name="popover">Popover</a>
 
@@ -85,6 +91,8 @@ wp_enqueue_style( WPDKUIComponents::POPOVER );
 $( document ).trigger( 'wpdk-popover' );
 ```
 
+**Back top [⬆](#TOC)**
+
 ## <a name="preferences">Preferences</a>
 
 > Autoload by `WPDKPreferencesViewController` for import/export process
@@ -95,6 +103,8 @@ $( document ).trigger( 'wpdk-popover' );
 wp_enqueue_script( WPDKUIComponents::PREFERENCES );
 wp_enqueue_style( WPDKUIComponents::PREFERENCES );
 ```
+
+**Back top [⬆](#TOC)**
 
 ## <a name="ribbonize">Ribbonize</a>
 
@@ -108,6 +118,8 @@ wp_enqueue_style( WPDKUIComponents::PREFERENCES );
 wp_enqueue_script( WPDKUIComponents::RIBBONIZE );
 wp_enqueue_style( WPDKUIComponents::RIBBONIZE );
 ```
+
+**Back top [⬆](#TOC)**
 
 ## <a name="tooltip">Tooltip</a>
 
@@ -123,6 +135,8 @@ wp_enqueue_style( WPDKUIComponents::TOOLTIP );
 ```js
 $( document ).trigger( 'wpdk-tooltip' );
 ```
+
+**Back top [⬆](#TOC)**
 
 ## <a name="transition">Transition</a>
 
