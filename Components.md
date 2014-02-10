@@ -1,8 +1,8 @@
 The WPDK Components are extensions Javascript/CSS
 
-* (Alert)
-* [Button]
-* [[Modal]]
+* Alert
+* Button
+* Modal
 * Popover
 * Tooltip
 * Preferences
