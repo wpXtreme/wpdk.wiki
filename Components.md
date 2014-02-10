@@ -4,6 +4,7 @@ The WPDK Components are extensions Javascript/CSS
 
 * [Alert](#alert)
 * [Button](#button)
+* [Controls](#controls)
 * [Dynamic Table](#dynamic-table)
 * [Modal](#modal)
 * [Popover](#popover)
@@ -45,6 +46,25 @@ wp_enqueue_style( WPDKUIComponents::BUTTON );
 ```
 
 **Back top [⬆](#TOC)**
+
+
+## <a name="controls">Controls</a>
+
+> The WPDK core controls for swipe, locked controls, clear input, ...
+
+#### Load
+
+```php
+wp_enqueue_script( WPDKUIComponents::CONTROLS );
+wp_enqueue_style( WPDKUIComponents::CONTROLS );
+```
+
+#### Refresh
+
+No refresh needed
+
+**Back top [⬆](#TOC)**
+
 
 ## <a name="dynamic-table">Dynamic Table</a>
 
