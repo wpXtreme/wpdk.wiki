@@ -1,14 +1,15 @@
 The WPDK Components are extensions Javascript/CSS
 
-* Alert
-* Button
-* Modal
-* Popover
-* Tooltip
-* Preferences
+* [Alert](#alert)
+* [Button](#button)
+* [Dynamic Table](#dynamic-table)
+* [Modal](#modal)
+* [Popover](#popover)
+* [Tooltip](#tooltip)
+* [Preferences](#preferences)
 
 
-## Alert
+## <a name="alert">Alert</a>
 
 #### Load
 
@@ -23,7 +24,7 @@ wp_enqueue_style( WPDKUIComponents::ALERT );
 $( document ).trigger( 'wpdk-alert' );
 ```
 
-## Button
+## <a name="button">Button</a>
 
 > Manage button group
 
@@ -34,22 +35,16 @@ wp_enqueue_script( WPDKUIComponents::BUTTON );
 wp_enqueue_style( WPDKUIComponents::BUTTON );
 ```
 
-## Tooltip
+## <a name="dynamic-table">Dynamic Table</a>
 
 #### Load
 
 ```php
-wp_enqueue_script( WPDKUIComponents::TOOLTIP );
-wp_enqueue_style( WPDKUIComponents::TOOLTIP );
+wp_enqueue_script( WPDKUIComponents::DYNAMIC_TABLE );
+wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
 ```
 
-#### Refresh
-
-```js
-$( document ).trigger( 'wpdk-tooltip' );
-```
-
-## Modal
+## <a name="modal">Modal</a>
 
 #### Dependences
 
@@ -62,7 +57,18 @@ wp_enqueue_script( WPDKUIComponents::MODAL );
 wp_enqueue_style( WPDKUIComponents::MODAL );
 ```
 
-## Popover
+## <a name="preferences">Preferences</a>
+
+> Autoload by `WPDKPreferencesViewController` for import/export process
+
+#### Load
+
+```php
+wp_enqueue_script( WPDKUIComponents::PREFERENCES );
+wp_enqueue_style( WPDKUIComponents::PREFERENCES );
+```
+
+## <a name="popover">Popover</a>
 
 #### Dependences
 
@@ -81,22 +87,18 @@ wp_enqueue_style( WPDKUIComponents::POPOVER );
 $( document ).trigger( 'wpdk-popover' );
 ```
 
-## Dynamic Table
+
+## <a name="tooltip">Tooltip</a>
 
 #### Load
 
 ```php
-wp_enqueue_script( WPDKUIComponents::DYNAMIC_TABLE );
-wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
+wp_enqueue_script( WPDKUIComponents::TOOLTIP );
+wp_enqueue_style( WPDKUIComponents::TOOLTIP );
 ```
 
-## Preferences
+#### Refresh
 
-> Autoload by `WPDKPreferencesViewController` for import/export process
-
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::PREFERENCES );
-wp_enqueue_style( WPDKUIComponents::PREFERENCES );
+```js
+$( document ).trigger( 'wpdk-tooltip' );
 ```
