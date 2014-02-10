@@ -6,6 +6,7 @@ The WPDK Components are extensions Javascript/CSS
 * [Modal](#modal)
 * [Popover](#popover)
 * [Preferences](#preferences)
+* [Ribbonize](#ribbonize)
 * [Tooltip](#tooltip)
 
 
@@ -87,6 +88,18 @@ wp_enqueue_script( WPDKUIComponents::PREFERENCES );
 wp_enqueue_style( WPDKUIComponents::PREFERENCES );
 ```
 
+## <a name="ribbonize">Ribbonize</a>
+
+> Experimental: display a tooltip on the right of textbox to notify something
+
+![image](https://f.cloud.github.com/assets/432181/2124228/40687f76-923a-11e3-9241-3ff038bd61c2.png)
+
+#### Load
+
+```php
+wp_enqueue_script( WPDKUIComponents::RIBBONIZE );
+wp_enqueue_style( WPDKUIComponents::RIBBONIZE );
+```
 
 ## <a name="tooltip">Tooltip</a>
 
