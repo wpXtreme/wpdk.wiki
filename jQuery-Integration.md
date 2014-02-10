@@ -8,7 +8,7 @@ The jQuery is manage by `WPDKjQuery` class in `wpdk.js` core Javascript.
 $( document ).trigger( 'wpdk-jquery-data-picker' );
 ```
 
-*********
+--
 
 ### Tabs
 
