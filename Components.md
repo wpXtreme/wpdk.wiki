@@ -31,7 +31,7 @@ wp_enqueue_style( WPDKUIComponents::ALERT );
 $( document ).trigger( 'wpdk-alert' );
 ```
 
-**[[⬆]](#TOC)**
+**[⬆](#TOC)**
 
 ## <a name="button">Button</a>
 
