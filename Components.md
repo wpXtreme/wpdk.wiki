@@ -121,7 +121,6 @@ $( document ).trigger( 'wpdk-popover' );
 
 ```php
 wp_enqueue_script( WPDKUIComponents::PREFERENCES );
-wp_enqueue_style( WPDKUIComponents::PREFERENCES );
 ```
 
 **Back top [⬆](#TOC)**
@@ -167,5 +166,4 @@ $( document ).trigger( 'wpdk-tooltip' );
 
 ```php
 wp_enqueue_script( WPDKUIComponents::TRANSITION );
-wp_enqueue_style( WPDKUIComponents::TRANSITION );
 ```
