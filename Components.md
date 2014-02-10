@@ -15,6 +15,10 @@ The WPDK Components are extensions Javascript/CSS
 
 ## <a name="alert">Alert</a>
 
+> Interactive Alert
+
+![image](https://f.cloud.github.com/assets/432181/2125256/24303920-924e-11e3-97dd-59416da9b291.png)
+
 #### Dependences
 
     Controls, Transition
