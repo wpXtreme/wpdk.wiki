@@ -8,7 +8,7 @@ The WPDK Components are extensions Javascript/CSS
 * [Preferences](#preferences)
 * [Ribbonize](#ribbonize)
 * [Tooltip](#tooltip)
-
+* [Transition](#transition)
 
 ## <a name="alert">Alert</a>
 
@@ -114,4 +114,16 @@ wp_enqueue_style( WPDKUIComponents::TOOLTIP );
 
 ```js
 $( document ).trigger( 'wpdk-tooltip' );
+```
+
+## <a name="transition">Transition</a>
+
+> For simple transition effects, include wpdk-transition.js once alongside the other JS files.
+> wpdk-transition.js is a basic helper for transitionEnd events as well as a CSS transition emulator. It's used by the other plugins to check for CSS transition support and to catch hanging transitions.
+
+#### Load
+
+```php
+wp_enqueue_script( WPDKUIComponents::TRANSITION );
+wp_enqueue_style( WPDKUIComponents::TRANSITION );
 ```
