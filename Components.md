@@ -12,6 +12,10 @@ The WPDK Components are extensions Javascript/CSS
 
 ## <a name="alert">Alert</a>
 
+#### Dependences
+
+    Transition
+
 #### Load
 
 ```php
@@ -49,7 +53,7 @@ wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
 
 #### Dependences
 
-    Button
+    Button, Transition
 
 #### Load
 
@@ -62,7 +66,7 @@ wp_enqueue_style( WPDKUIComponents::MODAL );
 
 #### Dependences
 
-    Tooltip
+    Tooltip, Transition
 
 #### Load
 
