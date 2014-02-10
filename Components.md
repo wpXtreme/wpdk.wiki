@@ -1,4 +1,6 @@
-<a name="#TOC"></a>The WPDK Components are extensions Javascript/CSS
+The WPDK Components are extensions Javascript/CSS
+
+### <a name="#TOC">Table of Content</a>
 
 * [Alert](#alert)
 * [Button](#button)
