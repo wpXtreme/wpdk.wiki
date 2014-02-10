@@ -13,6 +13,17 @@ wp_enqueue_style( WPDKUIComponents::ALERT );
 $( document ).trigger( 'wpdk-alert' );
 ```
 
+## Button
+
+> Manage button group
+
+#### Load
+
+```php
+wp_enqueue_script( WPDKUIComponents::BUTTON );
+wp_enqueue_style( WPDKUIComponents::BUTTON );
+```
+
 ## Tooltip
 
 #### Load
@@ -30,6 +41,10 @@ $( document ).trigger( 'wpdk-tooltip' );
 
 ## Modal
 
+#### Dependences
+
+    Button
+
 #### Load
 
 ```php
@@ -38,6 +53,10 @@ wp_enqueue_style( WPDKUIComponents::MODAL );
 ```
 
 ## Popover
+
+#### Dependences
+
+    Tooltip
 
 #### Load
 
