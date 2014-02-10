@@ -5,8 +5,8 @@ The WPDK Components are extensions Javascript/CSS
 * [Dynamic Table](#dynamic-table)
 * [Modal](#modal)
 * [Popover](#popover)
-* [Tooltip](#tooltip)
 * [Preferences](#preferences)
+* [Tooltip](#tooltip)
 
 
 ## <a name="alert">Alert</a>
@@ -57,17 +57,6 @@ wp_enqueue_script( WPDKUIComponents::MODAL );
 wp_enqueue_style( WPDKUIComponents::MODAL );
 ```
 
-## <a name="preferences">Preferences</a>
-
-> Autoload by `WPDKPreferencesViewController` for import/export process
-
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::PREFERENCES );
-wp_enqueue_style( WPDKUIComponents::PREFERENCES );
-```
-
 ## <a name="popover">Popover</a>
 
 #### Dependences
@@ -85,6 +74,17 @@ wp_enqueue_style( WPDKUIComponents::POPOVER );
 
 ```js
 $( document ).trigger( 'wpdk-popover' );
+```
+
+## <a name="preferences">Preferences</a>
+
+> Autoload by `WPDKPreferencesViewController` for import/export process
+
+#### Load
+
+```php
+wp_enqueue_script( WPDKUIComponents::PREFERENCES );
+wp_enqueue_style( WPDKUIComponents::PREFERENCES );
 ```
 
 
