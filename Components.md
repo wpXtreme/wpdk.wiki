@@ -116,6 +116,7 @@ $( document ).trigger( 'wpdk-popover' );
 ## <a name="preferences">Preferences</a>
 
 > Autoload by `WPDKPreferencesViewController` for import/export process
+> At this time no `wpdk-preferences.css` is supported, see `wpdk-controls.css` for one line for preferences
 
 #### Load
 
