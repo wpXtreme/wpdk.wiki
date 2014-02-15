@@ -128,6 +128,13 @@ FACEBOOK        = 'wpdk-icon-facebook';
 APPLE           = 'wpdk-icon-apple';
 TWITTER         = 'wpdk-icon-twitter';
 GOOGLE_PLUS     = 'wpdk-icon-gplus';
+FIREFOX         = 'wpdk-icon-firefox';   
+CHROME          = 'wpdk-icon-chrome';    
+OPERA           = 'wpdk-icon-opera';     
+IE              = 'wpdk-icon-ie';        
+TAG             = 'wpdk-icon-tag';       
+TAGS            = 'wpdk-icon-tags';      
+DOC_INV         = 'wpdk-icon-doc-inv';   
 ```
 
 <table>
