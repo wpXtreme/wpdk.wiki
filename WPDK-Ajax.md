@@ -1,5 +1,10 @@
 WPDK provides a set of tools to manage Ajax process. 
 
+* `WPDKAjax` PHP subclass
+* `WPDKAjaxResponse` PHP/Javascript helper
+* `wpdk_i18n.ajaxURL` Javascript URL
+
+
 ## PHP subclass
 
 The main class is `WPDKAjax`. You can subclass this class following the skeleton below
