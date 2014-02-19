@@ -74,8 +74,42 @@ if ( wpdk_is_ajax() ) {
     {
       // Prepare response
       $response = new WPDKAjaxResponse();
+
+      // Your code...
+
       $response->json();
     }
   }
 }
 ```
+
+In your action method you can use the `WPDKAjaxResponse` class. This class has three simple properties: `error`, `message`, `data`
+
+## Javascript
+
+WPDK provides the `WPDKAjaxResponse` class also in Javascript side. A typical request is:
+
+```js
+
+// Sending something...                                
+$.post( wpdk_i18n.ajaxURL,                                               
+  {                                                                      
+    action  : 'my_ajax_action',                      
+    param   : 'Hello, World'                                              
+  },                                                                     
+  function ( data )                                                      
+  {         
+    // Catch response                                                             
+    var response = new WPDKAjaxResponse( data );                         
+                                                                         
+    // OK                                                                
+    if ( empty( response.error ) ) {                                     
+      console.log( response );                                           
+    }                                                                    
+    // Error                                                             
+    else {                                                               
+      alert( response.error );                                           
+    }                                                                    
+  } );                                                                   
+```
+
