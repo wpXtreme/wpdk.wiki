@@ -1,4 +1,4 @@
-WPDK provides a set of tools to manage Ajax process. 
+<a name="TOC"></a>WPDK provides a set of tools to manage Ajax process. 
 
 * `WPDKAjax` PHP subclass
 * `WPDKAjaxResponse` PHP/Javascript helper
@@ -90,6 +90,10 @@ if ( wpdk_is_ajax() ) {
 
 In your action method you can use the `WPDKAjaxResponse` class. This class has three simple properties: `error`, `message`, `data`
 
+**Back top [⬆](#TOC)**
+
+----
+
 ## Javascript
 
 WPDK provides the `WPDKAjaxResponse` class also in Javascript side. A typical request is:
@@ -117,4 +121,8 @@ $.post( wpdk_i18n.ajaxURL,
     }                                                                    
   } );                                                                   
 ```
+
+**Back top [⬆](#TOC)**
+
+-----
 
