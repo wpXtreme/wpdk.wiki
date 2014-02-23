@@ -149,10 +149,11 @@ INFO_CIRCLED    = 'wpdk-icon-info-circled';
 You can use new `WPDKGlyphIcons` feature in Javascript too.
 
 ```js
+
+// Display a glyph
 WPDKGlyphIcons.display( WPDKGlyphIcons.ATTENTION );
 
-// Or
-
+// Return the HTML markup for a glyph
 var my_gliph = WPDKGlyphIcons.html( WPDKGlyphIcons.ATTENTION );
 ``` 
 
