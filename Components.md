@@ -15,7 +15,7 @@ WPDKUIComponents::enqueue( array( WPDKUIComponents::MODAL, WPDKUIComponents::TOO
 Usually the WPDK components support a refresh by event as:
 
 ```js
-$( document ).trigger( 'wpdk-alert' );
+$( document ).trigger( WPDKUIComponents:ALERT );
 ```
 
 ### <a name="TOC">Table of Content</a>
@@ -45,7 +45,7 @@ $( document ).trigger( 'wpdk-alert' );
 #### Refresh
 
 ```js
-$( document ).trigger( 'wpdk-alert' );
+$( document ).trigger( WPDKUIComponents.ALERT );
 ```
 
 **Back top [⬆](#TOC)**
@@ -107,7 +107,7 @@ No refresh needed
 #### Refresh
 
 ```js
-$( document ).trigger( 'wpdk-popover' );
+$( document ).trigger( WPDKUIComponents.POPOVER );
 ```
 
 **Back top [⬆](#TOC)**
@@ -155,7 +155,7 @@ $( document ).trigger( 'wpdk-popover' );
 #### Refresh
 
 ```js
-$( document ).trigger( 'wpdk-tooltip' );
+$( document ).trigger( WPDKUIComponents.TOOLTIP );
 ```
 
 **Back top [⬆](#TOC)**
