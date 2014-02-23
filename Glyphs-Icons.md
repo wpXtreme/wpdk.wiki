@@ -140,6 +140,8 @@ IE              = 'wpdk-icon-ie';
 TAG             = 'wpdk-icon-tag';       
 TAGS            = 'wpdk-icon-tags';      
 DOC_INV         = 'wpdk-icon-doc-inv';   
+HELP_CIRCLED    = 'wpdk-icon-help-circled';
+INFO_CIRCLED    = 'wpdk-icon-info-circled';
 ```
 
 ### <a name="js"></a>Javascript WPDKGlyphIcons class
