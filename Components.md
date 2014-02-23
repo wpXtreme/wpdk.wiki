@@ -1,4 +1,22 @@
-The WPDK Components are extensions Javascript/CSS
+The WPDK Components are extensions Javascript/CSS.
+
+The PHP class `WPDKUIComponents` manage the Javascript and CSS style under the `assets` folder of WPDK. You can load a specified components by using:
+
+```php
+<?php
+
+// Load a single components
+WPDKUIComponents::enqueue( WPDKUIComponents::TOOLTIP );
+
+// Load one or more components
+WPDKUIComponents::enqueue( array( WPDKUIComponents::MODAL, WPDKUIComponents::TOOLTIP ) );
+```
+
+Usually the WPDK components support a refresh by event as:
+
+```js
+$( document ).trigger( 'wpdk-alert' );
+```
 
 ### <a name="TOC">Table of Content</a>
 
@@ -24,13 +42,6 @@ The WPDK Components are extensions Javascript/CSS
 
     Controls, Transition
 
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::ALERT );
-wp_enqueue_style( WPDKUIComponents::ALERT );
-```
-
 #### Refresh
 
 ```js
@@ -44,13 +55,6 @@ $( document ).trigger( 'wpdk-alert' );
 ## <a name="button">Button</a>
 
 > Manage button group
-
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::BUTTON );
-wp_enqueue_style( WPDKUIComponents::BUTTON );
-```
 
 **Back top [⬆](#TOC)**
 
@@ -66,13 +70,6 @@ wp_enqueue_style( WPDKUIComponents::BUTTON );
 ##### Clear
 ![image](https://f.cloud.github.com/assets/432181/2125239/bb7ed116-924d-11e3-8cbf-1b1646c44365.png)
 
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::CONTROLS );
-wp_enqueue_style( WPDKUIComponents::CONTROLS );
-```
-
 #### Refresh
 
 No refresh needed
@@ -87,13 +84,6 @@ No refresh needed
 
     Controls
 
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::DYNAMIC_TABLE );
-wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
-```
-
 **Back top [⬆](#TOC)**
 
 -----------------------------------------------------------
@@ -104,13 +94,6 @@ wp_enqueue_style( WPDKUIComponents::DYNAMIC_TABLE );
 
     Controls, Button, Transition
 
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::MODAL );
-wp_enqueue_style( WPDKUIComponents::MODAL );
-```
-
 **Back top [⬆](#TOC)**
 
 -----------------------------------------------------------
@@ -120,13 +103,6 @@ wp_enqueue_style( WPDKUIComponents::MODAL );
 #### Dependences
 
     Controls, Tooltip, Transition
-
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::POPOVER );
-wp_enqueue_style( WPDKUIComponents::POPOVER );
-```
 
 #### Refresh
 
@@ -147,12 +123,6 @@ $( document ).trigger( 'wpdk-popover' );
 
     Controls
 
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::PREFERENCES );
-```
-
 **Back top [⬆](#TOC)**
 
 -----------------------------------------------------------
@@ -166,12 +136,6 @@ wp_enqueue_script( WPDKUIComponents::PREFERENCES );
 
 <div style="padding:16px;background-color:#FDF7F7;border-left:4px solid #D9534F">Progress bars use CSS3 transitions and animations to achieve some of their effects. These features are not supported in Internet Explorer 9 and below or older versions of Firefox. Opera 12 does not support animations.</div>
 
-#### Load
-
-```php
-wp_enqueue_style( WPDKUIComponents::PROGRESS );
-```
-
 **Back top [⬆](#TOC)**
 
 -----------------------------------------------------------
@@ -182,25 +146,11 @@ wp_enqueue_style( WPDKUIComponents::PROGRESS );
 
 ![image](https://f.cloud.github.com/assets/432181/2124228/40687f76-923a-11e3-9241-3ff038bd61c2.png)
 
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::RIBBONIZE );
-wp_enqueue_style( WPDKUIComponents::RIBBONIZE );
-```
-
 **Back top [⬆](#TOC)**
 
 -----------------------------------------------------------
 
 ## <a name="tooltip">Tooltip</a>
-
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::TOOLTIP );
-wp_enqueue_style( WPDKUIComponents::TOOLTIP );
-```
 
 #### Refresh
 
@@ -216,12 +166,6 @@ $( document ).trigger( 'wpdk-tooltip' );
 
 > For simple transition effects, include wpdk-transition.js once alongside the other JS files.
 > wpdk-transition.js is a basic helper for transitionEnd events as well as a CSS transition emulator. It's used by the other plugins to check for CSS transition support and to catch hanging transitions.
-
-#### Load
-
-```php
-wp_enqueue_script( WPDKUIComponents::TRANSITION );
-```
 
 **Back top [⬆](#TOC)**
 
