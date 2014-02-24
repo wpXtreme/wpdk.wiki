@@ -10,6 +10,9 @@ WPDKUIComponents::enqueue( WPDKUIComponents::TOOLTIP );
 
 // Load one or more components
 WPDKUIComponents::enqueue( array( WPDKUIComponents::MODAL, WPDKUIComponents::TOOLTIP ) );
+
+// Or... like kind of magic
+WPDKUIComponents::enqueue( WPDKUIComponents::MODAL, WPDKUIComponents::TOOLTIP );
 ```
 
 Usually the WPDK components support a refresh by event as:
