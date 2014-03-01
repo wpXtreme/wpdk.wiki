@@ -23,7 +23,7 @@ class MyListTableViewController extends WPDKListTableViewController {
    */
   public $model;
 
-/**
+  /**
    * Create an instance of WPXShortcodesManagerShortcodesViewController class
    *
    * @brief Construct
@@ -118,6 +118,9 @@ The model provides several method for data as
   // Statuses
   public function statuses() {}
 
+  // Process actions - called before process_bulk_action() of the view controller
+  public function process_bulk_action() {}
+
   // Optional CRUD
   public function create() {}   // or insert()
   public function read() {}     // or name of item
@@ -134,8 +137,19 @@ The model provides several method for data as
   public function get_actions_with_status() {}
   public function get_bulk_actions_with_status() {}
 
-
 ```
 
 
 ### WPDKListTableItemStatuses
+
+This is a utility class that provides a guide line and the default common statues
+
+```php
+<?php
+
+  // Default standard statuses
+  const ALL     = 'all';
+  const PUBLISH = 'publish';
+  const DRAFT   = 'draft';
+  const TRASH   = 'trash';
+```
