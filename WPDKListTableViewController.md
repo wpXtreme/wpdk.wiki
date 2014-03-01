@@ -48,6 +48,28 @@ class MyListTableViewController extends WPDKListTableViewController {
 }
 ```
 
+Your `WPDKListTableViewController` provides all view/output method. All logic and model data are in the `WPDKListTableModel`.
+
+The `WPDKListTableViewController` class also provides
+
+```php
+<?php
+
+  // Load and admin head
+  public function load() {}
+  public function admin_head() {}
+
+  // Extra table nav, inherith by WP_List_Table
+  public function extra_tablenav() {}
+
+  // Column contain
+  public function column_default() {}
+
+  // Actions view - this method is called after process_bulk_action() in model
+  public function process_bulk_action() {}
+
+```
+
 ### WPDKListTableModel
 
 A list table model describe the data show by view controller. Your class have to subclass a generic `WPDKListTableModel` class and provides a set of method to descrive your data. A typical model is
