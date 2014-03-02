@@ -138,5 +138,10 @@ The model provides several method for data as
   public function get_status() {}
   public function get_actions_with_status() {}
   public function get_bulk_actions_with_status() {}
-
 ```
+
+### Database
+
+If your model is a database table you can use the `WPDKDBTableModelListTable` class. This class is an extends of `WPDKDBTableModel` and is very similar to `WPDKListTableModel`. In practice `WPDKDBTableModelListTable` is a merge of `WPDKDBTableModel` and `WPDKListTableModel`.
+
+![image](https://f.cloud.github.com/assets/432181/2304187/510c7c70-a20b-11e3-8d1f-cc4d1d2e7823.png)
