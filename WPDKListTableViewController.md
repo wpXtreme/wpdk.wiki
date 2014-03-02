@@ -140,6 +140,33 @@ The model provides several method for data as
   public function get_bulk_actions_with_status() {}
 ```
 
+### Process data
+
+You'll use the `process_bulk_action` method to process the post data. The process result can be handle by `action_result` property as show below
+
+```php
+<?php
+...
+$this->action_result = WPXSmartShopStats::init()->insert( $_REQUEST );
+```
+
+After this, in `process_bulk_action` of view controller, you can check the `action_result` property and display the right alert (success or error). For example
+
+```php
+<?php
+...
+  // Insert
+  case WPXSmartShopStats::ACTION_INSERT:
+
+    // Successfully
+    if( false === WPXSmartShopStats::init()->action_result ) {
+      ...
+    }
+...
+```
+
+
+
 ### Database
 
 If your model is a database table you can use the `WPDKDBTableModelListTable` class. This class is an extends of `WPDKDBTableModel` and is very similar to `WPDKListTableModel`. In practice `WPDKDBTableModelListTable` is a merge of `WPDKDBTableModel` and `WPDKListTableModel`.
