@@ -2,7 +2,7 @@
 
 The `WPDKListTableViewController` is an extension of WordPress `WP_List_Table`. In the WPDK environment the view is separated by the data model. In WordPress `WP_List_Table` combine view and data.
 
-![image](https://f.cloud.github.com/assets/432181/2301528/1371848a-a14a-11e3-9c4e-9bc01786ae8d.png)
+![Graph](https://f.cloud.github.com/assets/432181/2304068/7d489ce8-a200-11e3-829a-b864936ba265.png)
 
 ### Subclass WP_List_Table
 
