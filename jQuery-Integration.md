@@ -12,11 +12,11 @@ WPDK provides a several method to make an autocomplete input text.
 <input type="text"
        name="name_of_control"
        data-autocomplete="users"
-       data-delay="500"                                        <!-- Optional -->
-       data-min_length="2"                                     <!-- Optional -->
-       data-query="[user_login,user_nicename,user_email]"      <!-- Optional -->
-       data-avatar="true"                                      <!-- Optional -->
-       data-avatar_size="32"                                   <!-- Optional -->
+       data-delay="500"                                        <!-- Optional ->
+       data-min_length="2"                                     <!-- Optional ->
+       data-query="[user_login,user_nicename,user_email]"      <!-- Optional ->
+       data-avatar="true"                                      <!-- Optional ->
+       data-avatar_size="32"                                   <!-- Optional ->
        data-target="#my_control_id"
 />
 <input type="hidden" id="my_control_id" />
