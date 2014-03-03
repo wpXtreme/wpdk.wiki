@@ -6,13 +6,13 @@ The PHP class `WPDKUIComponents` manage the Javascript and CSS style under the `
 <?php
 
 // Load a single components
-WPDKUIComponents::enqueue( WPDKUIComponents::TOOLTIP );
+WPDKUIComponents::init()->enqueue( WPDKUIComponents::TOOLTIP );
 
 // Load one or more components
-WPDKUIComponents::enqueue( array( WPDKUIComponents::MODAL, WPDKUIComponents::TOOLTIP ) );
+WPDKUIComponents::init()->enqueue( array( WPDKUIComponents::MODAL, WPDKUIComponents::TOOLTIP ) );
 
 // Or... like kind of magic
-WPDKUIComponents::enqueue( WPDKUIComponents::MODAL, WPDKUIComponents::TOOLTIP );
+WPDKUIComponents::init()->enqueue( WPDKUIComponents::MODAL, WPDKUIComponents::TOOLTIP );
 ```
 
 Usually the WPDK components support a refresh by event as:
@@ -30,10 +30,20 @@ You can subclass the `WPDKUIComponents` in your plugin
 
 class MyComponents extends WPDKUIComponents {           
                                                         
-    const MY_COMPONENT_ID = 'my-component-id';          
+    const MY_COMPONENT_ID = 'my-component-id';       
+
+    // Implement your init (php < 5.3)
+    public static function init()
+    {
+      static $instance = null;
+      if ( is_null( $instance ) ) {
+        $instance = new self;
+      }
+      return $instance;
+    }   
                                                         
     public function components()                        
-   {                                                    
+    {                                                    
       $components = array(                              
         'url_js'        => 'your url javascript',       
         'url_css'       => 'your url css',              
