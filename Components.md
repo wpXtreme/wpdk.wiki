@@ -21,7 +21,37 @@ Usually the WPDK components support a refresh by event as:
 $( document ).trigger( WPDKUIComponents:ALERT );
 ```
 
-### <a name="TOC">Table of Content</a>
+### Subclassing
+
+You can subclass the `WPDKUIComponents` in your plugin
+
+```php
+<?php
+
+class MyComponents extends WPDKUIComponents {           
+                                                        
+    const MY_COMPONENT_ID = 'my-component-id';          
+                                                        
+    public function components()                        
+   {                                                    
+      $components = array(                              
+        'url_js'        => 'your url javascript',       
+        'url_css'       => 'your url css',              
+        'version'       => 'your plugin version',       
+                                                        
+        'components'    => array(                       
+           self::MY_COMPONENT_ID => array(              
+             'has_js'  => array( // deps ),             
+             'has_css' => array( // deps ),             
+           ),                                           
+           // Other components                          
+         ),                                             
+      );                                                
+   }                                                    
+}                                                       
+```
+
+### <a name="TOC">WPDK Components</a>
 
 * [Alert](#alert)
 * [Button](#button)
