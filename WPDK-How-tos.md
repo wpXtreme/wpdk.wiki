@@ -141,17 +141,22 @@ This plugin sample follows these rules. The way to implement *WPDK autoloading t
 * remove from your source code all `(require|include)(_once)` related to the internal classes of your project.
 * create a private method in the main class of your plugin (the class that extends `WPDKWordPressPlugin`), in which you will insert the autoloading code. In this sample, the method is called `_registerClasses`.
 * inside this method, build a simple array like this:
+
 ```php
+<?php
+
 $includes = array(
       $this->classesPath . 'admin/wpdk-sample-admin.php'              => 'WPDKSamplePlugin5Admin',
-      $this->classesPath . 'config/wpdk-sample-configuration-vc.php'  => 'ControlsConfiguration5ViewController',
-      $this->classesPath . 'config/wpdk-sample-configuration.php'     => 'ControlsConfiguration5',
+      $this->classesPath . 'config/wpdk-sample-configuration-vc.php'  => 'PreferencesViewController',
+      $this->classesPath . 'config/wpdk-sample-preferences.php'       => 'PreferencesModel',
       $this->classesPath . 'config/about-vc.php'                      => 'About5ViewController',
       $this->classesPath . 'config/controls-configuration-view.php'   => 'ControlsConfiguration5View',
       $this->classesPath . 'config/controls-settings.php'             => 'ControlsSettings5'
     );
 ```
+
 The key of any element is a PHP file path related to internal files of project, and is always expressed in absolute value. The related value for any key is the class name defined in the file. *If a file contains two or more classes, set them as an array*, like this: `array('firstclass', 'secondclass' ...)`
+
 * invoke the `registerAutoloadClass` method of `WPDKWordPressPlugin` class, passing the array just created: `$this->registerAutoloadClass( $includes );`. This is the core method that physically enable autoloading of your code.
 * call `_registerClasses` method in the constructor of your main class, and **ensure this calling is ALWAYS the first thing your constructor does**, in order to avoid inconvenients.
 
