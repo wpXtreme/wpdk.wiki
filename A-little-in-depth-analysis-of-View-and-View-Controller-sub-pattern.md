@@ -113,13 +113,13 @@ Moreover, the `WPDKView` exposes several useful methods as:
 ```php
 <?php
 
-/* Get HTML markup from a view */
+// Get HTML markup from a view
 $html = $view->html();
 
-/* Display HTML markup from a view */
+// Display HTML markup from a view
 $view->display();
 
-/* Add a sub view; manage hierarchy of views */
+// Add a sub view; manage hierarchy of views
 $view->addSubview( $second_view );
 
 ```
