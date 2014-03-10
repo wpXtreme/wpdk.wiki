@@ -20,6 +20,7 @@ In the root directory of your plugin, create a file named `testplugin.php`. Insi
 
 ```php
 <?php
+
 /**
  * Plugin Name: Test Plugin
  * Plugin URI: http://your-domain.com
