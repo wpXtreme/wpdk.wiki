@@ -163,41 +163,41 @@ To override this method and put all the code you need to execute whenever your p
 ```php
 <?php
 
+/**
+  * Plugin Name: Test Plugin
+  * Plugin URI: http://your-domain.com
+  * Description: my WordPress plugin with full WPDK support
+  * Version: 1.0.0
+  * Author: You
+  * Author URI: http://your-domain.com
+  */
+
+// Include WPDK framework - the root directory name of WPDK may be different.
+// Please change the line below according to your environment.
+require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+
+// Define of include your main plugin class
+if( !class_exists( 'TestPlugin' ) ) {
+  class TestPlugin extends WPDKWordPressPlugin {
+
     /**
-      * Plugin Name: Test Plugin
-      * Plugin URI: http://your-domain.com
-      * Description: my WordPress plugin with full WPDK support
-      * Version: 1.0.0
-      * Author: You
-      * Author URI: http://your-domain.com
+      * Create an instance of TestPlugin class
       */
+    public function __construct( $file ) {
 
-    // Include WPDK framework - the root directory name of WPDK may be different.
-    // Please change the line below according to your environment.
-    require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+      parent::__construct( $file );
 
-    // Define of include your main plugin class
-    if( !class_exists( 'TestPlugin' ) ) {
-      class TestPlugin extends WPDKWordPressPlugin {
-      
-        /**
-          * Create an instance of TestPlugin class
-          */
-        public function __construct( $file ) {
-
-          parent::__construct( $file );
-
-        }
-
-        /* Called when the plugin is activate - only first time. */
-        public function activation() {
-          /* To override. */
-        }
-
-      }
     }
 
-    $GLOBALS['TestPlugin'] = new TestPlugin();
+    // Called when the plugin is activate - only first time
+    public function activation() {
+      // To override
+    }
+
+  }
+}
+
+$GLOBALS['TestPlugin'] = new TestPlugin();
 ```
 
 In `activation` method you can insert the code your plugin eventually needs to execute in plugin activation phase.
@@ -210,46 +210,46 @@ To override this method and put all the code you need to execute whenever your p
 
 ```php
 <?php
+/**
+  * Plugin Name: Test Plugin
+  * Plugin URI: http://your-domain.com
+  * Description: my WordPress plugin with full WPDK support
+  * Version: 1.0.0
+  * Author: You
+  * Author URI: http://your-domain.com
+  */
+
+// Include WPDK framework - the root directory name of WPDK may be different.
+// Please change the line below according to your environment.
+require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+
+// Define of include your main plugin class
+if( !class_exists( 'TestPlugin' ) ) {
+  class TestPlugin extends WPDKWordPressPlugin {
+
     /**
-      * Plugin Name: Test Plugin
-      * Plugin URI: http://your-domain.com
-      * Description: my WordPress plugin with full WPDK support
-      * Version: 1.0.0
-      * Author: You
-      * Author URI: http://your-domain.com
+      * Create an instance of TestPlugin class
       */
+    public function __construct( $file ) {
 
-    // Include WPDK framework - the root directory name of WPDK may be different.
-    // Please change the line below according to your environment.
-    require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+      parent::__construct( $file );
 
-    // Define of include your main plugin class
-    if( !class_exists( 'TestPlugin' ) ) {
-      class TestPlugin extends WPDKWordPressPlugin {
-      
-        /**
-          * Create an instance of TestPlugin class
-          */
-        public function __construct( $file ) {
-
-          parent::__construct( $file );
-
-        }
-
-        /* Called when the plugin is activate - only first time. */
-        public function activation() {
-          /* To override. */
-        }
-
-        /* Called when the plugin is deactivated. */
-        public function deactivation() {
-          /* To override. */
-        }
-
-      }
     }
 
-    $GLOBALS['TestPlugin'] = new TestPlugin();
+    // Called when the plugin is activate - only first time
+    public function activation() {
+      // To override
+    }
+
+    // Called when the plugin is deactivated
+    public function deactivation() {
+      // To override
+    }
+
+  }
+}
+
+$GLOBALS['TestPlugin'] = new TestPlugin();
 ```
 
 In `deactivation` method you can insert the code your plugin eventually needs to execute in plugin deactivation phase.
@@ -263,51 +263,51 @@ To override this method and put all the code you need to execute whenever your p
 ```php
 <?php
 
+/**
+  * Plugin Name: Test Plugin
+  * Plugin URI: http://your-domain.com
+  * Description: my WordPress plugin with full WPDK support
+  * Version: 1.0.0
+  * Author: You
+  * Author URI: http://your-domain.com
+  */
+
+// Include WPDK framework - the root directory name of WPDK may be different.
+// Please change the line below according to your environment.
+require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+
+// Define of include your main plugin class
+if( !class_exists( 'TestPlugin' ) ) {
+  class TestPlugin extends WPDKWordPressPlugin {
+
     /**
-      * Plugin Name: Test Plugin
-      * Plugin URI: http://your-domain.com
-      * Description: my WordPress plugin with full WPDK support
-      * Version: 1.0.0
-      * Author: You
-      * Author URI: http://your-domain.com
+      * Create an instance of TestPlugin class
       */
+    public function __construct( $file ) {
 
-    // Include WPDK framework - the root directory name of WPDK may be different.
-    // Please change the line below according to your environment.
-    require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+      parent::__construct( $file );
 
-    // Define of include your main plugin class
-    if( !class_exists( 'TestPlugin' ) ) {
-      class TestPlugin extends WPDKWordPressPlugin {
-      
-        /**
-          * Create an instance of TestPlugin class
-          */
-        public function __construct( $file ) {
-
-          parent::__construct( $file );
-
-        }
-
-        /* Called when the plugin is activate - only first time. */
-        public function activation() {
-          /* To override. */
-        }
-
-        /* Called when the plugin is deactivated. */
-        public function deactivation() {
-          /* To override. */
-        }
-        
-        /* Called when the plugin is loaded. */
-        public function loaded() {
-          /* To override. */
-        }
-        
-      }
     }
 
-    $GLOBALS['TestPlugin'] = new TestPlugin();
+    // Called when the plugin is activate - only first time
+    public function activation() {
+      // To override
+    }
+
+    // Called when the plugin is deactivated
+    public function deactivation() {
+      // To override
+    }
+
+    // Called when the plugin is loaded
+    public function loaded() {
+      // To override
+    }
+
+  }
+}
+
+$GLOBALS['TestPlugin'] = new TestPlugin();
 ```
 
 In `loaded` method you can insert the code your plugin eventually needs to execute in plugin loading.
@@ -323,56 +323,56 @@ To override this method and put all the code you need to execute whenever your p
 ```php
 <?php
 
+/**
+  * Plugin Name: Test Plugin
+  * Plugin URI: http://your-domain.com
+  * Description: my WordPress plugin with full WPDK support
+  * Version: 1.0.0
+  * Author: You
+  * Author URI: http://your-domain.com
+  */
+
+// Include WPDK framework - the root directory name of WPDK may be different.
+// Please change the line below according to your environment.
+require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+
+// Define of include your main plugin class
+if( !class_exists( 'TestPlugin' ) ) {
+  class TestPlugin extends WPDKWordPressPlugin {
+
     /**
-      * Plugin Name: Test Plugin
-      * Plugin URI: http://your-domain.com
-      * Description: my WordPress plugin with full WPDK support
-      * Version: 1.0.0
-      * Author: You
-      * Author URI: http://your-domain.com
+      * Create an instance of TestPlugin class
       */
+    public function __construct( $file ) {
 
-    // Include WPDK framework - the root directory name of WPDK may be different.
-    // Please change the line below according to your environment.
-    require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+      parent::__construct( $file );
 
-    // Define of include your main plugin class
-    if( !class_exists( 'TestPlugin' ) ) {
-      class TestPlugin extends WPDKWordPressPlugin {
-      
-        /**
-          * Create an instance of TestPlugin class
-          */
-        public function __construct( $file ) {
-
-          parent::__construct( $file );
-
-        }
-
-        /* Called when the plugin is activate - only first time. */
-        public function activation() {
-          /* To override. */
-        }
-
-        /* Called when the plugin is deactivated. */
-        public function deactivation() {
-          /* To override. */
-        }
-        
-        /* Called when the plugin is loaded. */
-        public function loaded() {
-          /* To override. */
-        }
-
-        /* Called when the plugin is fully loaded. */
-        public function preferences() {
-          /* To override. */    
-        }
-    
-      }
     }
 
-    $GLOBALS['TestPlugin'] = new TestPlugin();
+    // Called when the plugin is activate - only first time
+    public function activation() {
+      // To override
+    }
+
+    // Called when the plugin is deactivated
+    public function deactivation() {
+      // To override
+    }
+
+    // Called when the plugin is loaded
+    public function loaded() {
+      // To override
+    }
+
+    // Called when the plugin is fully loaded
+    public function preferences() {
+      // To override
+    }
+
+  }
+}
+
+$GLOBALS['TestPlugin'] = new TestPlugin();
 ```
 
 In `configuration` method you can insert the code your plugin eventually needs to execute about its configuration.
@@ -390,65 +390,65 @@ Your code, now:
 ```php
 <?php
 
+/**
+  * Plugin Name: Test Plugin
+  * Plugin URI: http://your-domain.com
+  * Description: my WordPress plugin with full WPDK support
+  * Version: 1.0.0
+  * Author: You
+  * Author URI: http://your-domain.com
+  */
+
+// Include WPDK framework - the root directory name of WPDK may be different.
+// Please change the line below according to your environment.
+require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+
+// Define of include your main plugin class
+if( !class_exists( 'TestPlugin' ) ) {
+  class TestPlugin extends WPDKWordPressPlugin {
+
     /**
-      * Plugin Name: Test Plugin
-      * Plugin URI: http://your-domain.com
-      * Description: my WordPress plugin with full WPDK support
-      * Version: 1.0.0
-      * Author: You
-      * Author URI: http://your-domain.com
+      * Create an instance of TestPlugin class
       */
+    public function __construct( $file ) {
 
-    // Include WPDK framework - the root directory name of WPDK may be different.
-    // Please change the line below according to your environment.
-    require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+      parent::__construct( $file );
 
-    // Define of include your main plugin class
-    if( !class_exists( 'TestPlugin' ) ) {
-      class TestPlugin extends WPDKWordPressPlugin {
-      
-        /**
-          * Create an instance of TestPlugin class
-          */
-        public function __construct( $file ) {
+      $this->defines();
 
-          parent::__construct( $file );
-
-          $this->defines();
-
-        }
-
-        /**
-          * Include the external file with my own defines
-          */
-        private function defines() {
-          include_once( 'defines.php' );
-        }
-
-        /* Called when the plugin is activate - only first time. */
-        public function activation() {
-          /* To override. */
-        }
-
-        /* Called when the plugin is deactivated. */
-        public function deactivation() {
-          /* To override. */
-        }
-        
-        /* Called when the plugin is loaded. */
-        public function loaded() {
-          /* To override. */
-        }
-
-        /* Called when the plugin is fully loaded. */
-        public function preferences() {
-          /* To override. */    
-        }
-    
-      }
     }
 
-    $GLOBALS['TestPlugin'] = new TestPlugin( __FILE__ );
+    /**
+      * Include the external file with my own defines
+      */
+    private function defines() {
+      include_once( 'defines.php' );
+    }
+
+    /* Called when the plugin is activate - only first time. */
+    public function activation() {
+      /* To override. */
+    }
+
+    /* Called when the plugin is deactivated. */
+    public function deactivation() {
+      /* To override. */
+    }
+
+    /* Called when the plugin is loaded. */
+    public function loaded() {
+      /* To override. */
+    }
+
+    /* Called when the plugin is fully loaded. */
+    public function preferences() {
+      /* To override. */
+    }
+
+  }
+}
+
+$GLOBALS['TestPlugin'] = new TestPlugin( __FILE__ );
 ```
 
 ### Writing code in your plugin specifically related to WordPress frontend
@@ -460,70 +460,70 @@ To override this method and put all the code you need to execute whenever your p
 ```php
 <?php
 
+/**
+  * Plugin Name: Test Plugin
+  * Plugin URI: http://your-domain.com
+  * Description: my WordPress plugin with full WPDK support
+  * Version: 1.0.0
+  * Author: You
+  * Author URI: http://your-domain.com
+  */
+
+// Include WPDK framework - the root directory name of WPDK may be different.
+// Please change the line below according to your environment.
+require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+
+// Define of include your main plugin class
+if( !class_exists( 'TestPlugin' ) ) {
+  class TestPlugin extends WPDKWordPressPlugin {
+
     /**
-      * Plugin Name: Test Plugin
-      * Plugin URI: http://your-domain.com
-      * Description: my WordPress plugin with full WPDK support
-      * Version: 1.0.0
-      * Author: You
-      * Author URI: http://your-domain.com
+      * Create an instance of TestPlugin class
       */
+    public function __construct( $file ) {
 
-    // Include WPDK framework - the root directory name of WPDK may be different.
-    // Please change the line below according to your environment.
-    require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+      parent::__construct( $file );
 
-    // Define of include your main plugin class
-    if( !class_exists( 'TestPlugin' ) ) {
-      class TestPlugin extends WPDKWordPressPlugin {
-      
-        /**
-          * Create an instance of TestPlugin class
-          */
-        public function __construct( $file ) {
+      $this->defines();
 
-          parent::__construct( $file );
-
-          $this->defines();
-
-        }
-
-        /**
-          * Include the external file with my own defines
-          */
-        private function defines() {
-          include_once( 'defines.php' );
-        }
-
-        /* Called when the plugin is activate - only first time. */
-        public function activation() {
-          /* To override. */
-        }
-
-        /* Called when the plugin is deactivated. */
-        public function deactivation() {
-          /* To override. */
-        }
-        
-        /* Called when the plugin is loaded. */
-        public function loaded() {
-          /* To override. */
-        }
-
-        /* Called when the plugin is fully loaded. */
-        public function preferences() {
-          /* To override. */    
-        }
-
-        /* Called only if the web request is related to the front-end side of WordPress */
-        public function theme() {
-          /* To override. */
-        }
-    
-      }
     }
 
-    $GLOBALS['TestPlugin'] = new TestPlugin( __FILE__ );
+    /**
+      * Include the external file with my own defines
+      */
+    private function defines() {
+      include_once( 'defines.php' );
+    }
+
+    /* Called when the plugin is activate - only first time. */
+    public function activation() {
+      /* To override. */
+    }
+
+    /* Called when the plugin is deactivated. */
+    public function deactivation() {
+      /* To override. */
+    }
+
+    /* Called when the plugin is loaded. */
+    public function loaded() {
+      /* To override. */
+    }
+
+    /* Called when the plugin is fully loaded. */
+    public function preferences() {
+      /* To override. */
+    }
+
+    /* Called only if the web request is related to the front-end side of WordPress */
+    public function theme() {
+      /* To override. */
+    }
+
+  }
+}
+
+$GLOBALS['TestPlugin'] = new TestPlugin( __FILE__ );
 ```
 
 In `theme` method, you can insert all code your plugin needs to execute in the front-end area of your WordPress environment. For example, you can insert here the declaration of a specific class instance that handles all stuffs about front-end area. Or you can directly add here some specific hooks related to front-end WordPress filters, like `the_title` or `the_content`. This gives your plugin more readability and flow comprehension.
@@ -539,75 +539,75 @@ To override this method and put all the code you need to execute whenever your p
 ```php
 <?php
 
+/**
+  * Plugin Name: Test Plugin
+  * Plugin URI: http://your-domain.com
+  * Description: my WordPress plugin with full WPDK support
+  * Version: 1.0.0
+  * Author: You
+  * Author URI: http://your-domain.com
+  */
+
+// Include WPDK framework - the root directory name of WPDK may be different.
+// Please change the line below according to your environment.
+require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+
+// Define of include your main plugin class
+if( !class_exists( 'TestPlugin' ) ) {
+  class TestPlugin extends WPDKWordPressPlugin {
+
     /**
-      * Plugin Name: Test Plugin
-      * Plugin URI: http://your-domain.com
-      * Description: my WordPress plugin with full WPDK support
-      * Version: 1.0.0
-      * Author: You
-      * Author URI: http://your-domain.com
+      * Create an instance of TestPlugin class
       */
+    public function __construct( $file ) {
 
-    // Include WPDK framework - the root directory name of WPDK may be different.
-    // Please change the line below according to your environment.
-    require_once( trailingslashit( dirname( __FILE__ ) ) . 'wpdk-production/wpdk.php' );
+      parent::__construct( $file );
 
-    // Define of include your main plugin class
-    if( !class_exists( 'TestPlugin' ) ) {
-      class TestPlugin extends WPDKWordPressPlugin {
-      
-        /**
-          * Create an instance of TestPlugin class
-          */
-        public function __construct( $file ) {
+      $this->defines();
 
-          parent::__construct( $file );
-
-          $this->defines();
-
-        }
-
-        /**
-          * Include the external file with my own defines
-          */
-        private function defines() {
-          include_once( 'defines.php' );
-        }
-
-        /* Called when the plugin is activate - only first time. */
-        public function activation() {
-          /* To override. */
-        }
-
-        /* Called when the plugin is deactivated. */
-       public  function deactivation() {
-          /* To override. */
-        }
-        
-        /* Called when the plugin is loaded. */
-        public function loaded() {
-          /* To override. */
-        }
-
-        /* Called when the plugin is fully loaded. */
-        public function preferences() {
-          /* To override. */    
-        }
-
-        /* Called only if the web request is related to the front-end side of WordPress */
-        public function theme() {
-          /* To override. */
-        }
-
-        /* Called only if the web request is related to the admin side of WordPress */
-        public function admin() {
-          /* To override. */
-        }
-    
-      }
     }
 
-    $GLOBALS['TestPlugin'] = new TestPlugin( __FILE__ );
+    /**
+      * Include the external file with my own defines
+      */
+    private function defines() {
+      include_once( 'defines.php' );
+    }
+
+    /* Called when the plugin is activate - only first time. */
+    public function activation() {
+      /* To override. */
+    }
+
+    /* Called when the plugin is deactivated. */
+   public  function deactivation() {
+      /* To override. */
+    }
+
+    /* Called when the plugin is loaded. */
+    public function loaded() {
+      /* To override. */
+    }
+
+    /* Called when the plugin is fully loaded. */
+    public function preferences() {
+      /* To override. */
+    }
+
+    /* Called only if the web request is related to the front-end side of WordPress */
+    public function theme() {
+      /* To override. */
+    }
+
+    /* Called only if the web request is related to the admin side of WordPress */
+    public function admin() {
+      /* To override. */
+    }
+
+  }
+}
+
+$GLOBALS['TestPlugin'] = new TestPlugin( __FILE__ );
 ```
 
 In `admin` method, you can insert all code your plugin needs to execute in the admin area of your WordPress environment. For example, you can insert here the declaration of a specific class instance that handles all stuffs about admin area ( plugin main menu item creation, css and javascript enqueuing, ecc. ) . Or you can directly add here some specific hooks related to administration WordPress filters, like `menu_order` or `admin_head`.  This gives your plugin more readability and flow comprehension.
