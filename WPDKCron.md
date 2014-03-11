@@ -82,7 +82,7 @@ class MyRecurringCron extends WPDKCron {
 
 `WPDKSingleCron` and `WPDKRecurringCron` are an alias of `WPDKCron`. These classes are useful to create single or recurring cron in easy way
 
-#### Single or One-Time
+#### WPDKSingleCron
 
 ```php
 <?php
@@ -103,7 +103,7 @@ class MySingleCron extends WPDKSingleCron {
 }
 ```
 
-#### Recurring
+#### WPDKRecurringCron
 
 ```php
 <?php
@@ -123,6 +123,10 @@ class MyRecurringCron extends WPDKRecurringCron {
   }
 }
 ```
+
+**[Back top ⬆](#TOC)**
+
+---
 
 ### WPDKCronSchedules
 
@@ -156,8 +160,14 @@ class MyRecurringCron extends WPDKRecurringCron {
 }
 ```
 
+**[Back top ⬆](#TOC)**
+
+---
+
 ### WPDKCronController
 
 This class provides two utility methods to remove single or all cron jobs.
 
+**[Back top ⬆](#TOC)**
 
+---
