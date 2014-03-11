@@ -117,3 +117,35 @@ class MyRecurringCron extends WPDKRecurringCron {
   }
 }
 ```
+
+### WPDKCronSchedules
+
+This class add some recurring time to standard WordPress schedules defines
+
+```php
+<?php
+
+const HALF_HOUR   = 'wpdk_half_hour';
+const TWO_MINUTES = 'wpdk_two_minutes';
+```
+
+You can use these new schedules by `WPDKCronSchedules::HALF_HOUR`, for example
+
+```php
+<?php
+
+class MyRecurringCron extends WPDKRecurringCron {
+
+  // Construct
+  public function __construct() 
+  {
+    parent::__construct( 'name_of_event', WPDKCronSchedules::HALF_HOUR );
+  }
+
+  // Event
+  public function cron()
+  {
+    // Hello, next start in 30 minutes (1/2 hour)
+  }
+}
+```
