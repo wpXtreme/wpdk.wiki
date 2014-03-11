@@ -21,7 +21,7 @@ event runs once and never runs again until it is rescheduled.
 WPDK provides a several class to manage WordPress cron
 
 * `WPDKCron`
-* `WPDKCronController`
+* `[WPDKCronController](#wpdkroncontroller)`
 * `WPDKCronSchedules`
 * `WPDKRecurringCron`
 * `WPDKSingleCron`
@@ -149,3 +149,9 @@ class MyRecurringCron extends WPDKRecurringCron {
   }
 }
 ```
+
+### WPDKCronController
+
+This class provides two utility methods to remove single or all cron jobs.
+
+
