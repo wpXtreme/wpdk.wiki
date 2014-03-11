@@ -9,3 +9,68 @@ One of the common misconceptions about cron in WordPress is that cron is always 
 This is also one of the caveats of cron. Because cron runs on page load, it is not 100% precise. If you
 have a scheduled cron job to run at midnight, but your Web site lacks adequate traffic, the scheduled
 job may not run until 12:30 a.m. or later because no one is on your Web site that late.
+
+### SCHEDULING CRON EVENTS
+
+Two types of cron events can be scheduled in WordPress: single and recurring. A recurring event is
+a cron job that runs on a schedule and has a set recurring time in which it will run again. A single
+event runs once and never runs again until it is rescheduled.
+
+### WPDKCron
+
+WPDK provides a several class to manage WordPress cron
+
+* `WPDKCron`
+* `WPDKCronController`
+* `WPDKCronSchedules`
+* `WPDKRecurringCron`
+* `WPDKSingleCron`
+
+### WPDKCron
+
+This is the most important and useful class. You can subclass `WPDKCron` to create any single or recurring cron.
+
+#### Single
+
+```php
+<?php
+
+class MyRecurringCron extends WPDKCron {
+
+  // Construct
+  public function __construct() 
+  {
+    parent::__construct( 'name_of_event', false, 'hourly );
+  }
+
+  // Event
+  public function cron()
+  {
+    // Hello, next start in 60 minutes
+  }
+}
+```
+
+#### Recurring
+
+```php
+<?php
+
+class MyRecurringCron extends WPDKCron {
+
+  // Construct
+  public function __construct() 
+  {
+    parent::__construct( 'name_of_event', false, 'hourly );
+  }
+
+  // Event
+  public function cron()
+  {
+    // Hello, next start in 60 minutes
+  }
+}
+```
+
+
+
