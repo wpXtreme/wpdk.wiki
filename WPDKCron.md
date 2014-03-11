@@ -16,15 +16,17 @@ Two types of cron events can be scheduled in WordPress: single and recurring. A 
 a cron job that runs on a schedule and has a set recurring time in which it will run again. A single
 event runs once and never runs again until it is rescheduled.
 
-### WPDKCron
+<a name="TOC"></a>
+
+### The WPDK Cron
 
 WPDK provides a several class to manage WordPress cron
 
-* `WPDKCron`
+* [WPDKCron](#wpdkcron)
 * [WPDKCronController](#wpdkcroncontroller)
-* `WPDKCronSchedules`
-* `WPDKRecurringCron`
-* `WPDKSingleCron`
+* [WPDKCronSchedules](#wpdkcronschedules)
+* [WPDKRecurringCron](#wpdkrecurringcron)
+* [WPDKSingleCron](#wpdksinglecron)
 
 ### WPDKCron
 
@@ -71,6 +73,10 @@ class MyRecurringCron extends WPDKCron {
   }
 }
 ```
+
+**[Back top ⬆](#TOC)**
+
+---
 
 ### Utility class
 
