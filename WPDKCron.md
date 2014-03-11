@@ -35,7 +35,7 @@ This is the most important and useful class. You can subclass `WPDKCron` to crea
 ```php
 <?php
 
-class MyRecurringCron extends WPDKCron {
+class MySingleCron extends WPDKCron {
 
   // Construct
   public function __construct() 
@@ -72,5 +72,48 @@ class MyRecurringCron extends WPDKCron {
 }
 ```
 
+### Utility class
 
+`WPDKSingleCron` and `WPDKRecurringCron` are an alias of `WPDKCron`. These classes are useful to create single or recurring cron in easy way
 
+#### Single or One-Time
+
+```php
+<?php
+
+class MySingleCron extends WPDKSingleCron {
+
+  // Construct
+  public function __construct() 
+  {
+    parent::__construct( 'name_of_event', time()+60 );
+  }
+
+  // Event
+  public function cron()
+  {
+    // Hello
+  }
+}
+```
+
+#### Recurring
+
+```php
+<?php
+
+class MyRecurringCron extends WPDKRecurringCron {
+
+  // Construct
+  public function __construct() 
+  {
+    parent::__construct( 'name_of_event', 'hourly' );
+  }
+
+  // Event
+  public function cron()
+  {
+    // Hello, next start in 60 minutes
+  }
+}
+```
