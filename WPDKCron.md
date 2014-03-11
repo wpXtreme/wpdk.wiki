@@ -30,7 +30,7 @@ WPDK provides a several class to manage WordPress cron
 
 This is the most important and useful class. You can subclass `WPDKCron` to create any single or recurring cron.
 
-#### Single
+#### Single or One-Time
 
 ```php
 <?php
@@ -40,13 +40,13 @@ class MyRecurringCron extends WPDKCron {
   // Construct
   public function __construct() 
   {
-    parent::__construct( 'name_of_event', false, 'hourly );
+    parent::__construct( 'name_of_event', time()+60 );
   }
 
   // Event
   public function cron()
   {
-    // Hello, next start in 60 minutes
+    // Hello
   }
 }
 ```
@@ -61,7 +61,7 @@ class MyRecurringCron extends WPDKCron {
   // Construct
   public function __construct() 
   {
-    parent::__construct( 'name_of_event', false, 'hourly );
+    parent::__construct( 'name_of_event', false, 'hourly' );
   }
 
   // Event
