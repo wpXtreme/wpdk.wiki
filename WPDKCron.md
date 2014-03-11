@@ -10,7 +10,7 @@ This is also one of the caveats of cron. Because cron runs on page load, it is n
 have a scheduled cron job to run at midnight, but your Web site lacks adequate traffic, the scheduled
 job may not run until 12:30 a.m. or later because no one is on your Web site that late.
 
-### SCHEDULING CRON EVENTS
+### Scheduling cron events
 
 Two types of cron events can be scheduled in WordPress: single and recurring. A recurring event is
 a cron job that runs on a schedule and has a set recurring time in which it will run again. A single
