@@ -18,7 +18,7 @@ WPDKUIComponents::init()->enqueue( WPDKUIComponents::MODAL, WPDKUIComponents::TO
 Usually the WPDK components support a refresh by event as:
 
 ```js
-$( document ).trigger( WPDKUIComponents:ALERT );
+$( document ).trigger( WPDKUIComponents.REFRESH_ALERT );
 ```
 
 ### Subclassing
@@ -88,7 +88,7 @@ class MyComponents extends WPDKUIComponents {
 #### Refresh
 
 ```js
-$( document ).trigger( WPDKUIComponents.ALERT );
+$( document ).trigger( WPDKUIComponents.REFRESH_ALERT );
 ```
 
 **Back top [⬆](#TOC)**
@@ -150,7 +150,7 @@ No refresh needed
 #### Refresh
 
 ```js
-$( document ).trigger( WPDKUIComponents.POPOVER );
+$( document ).trigger( WPDKUIComponents.REFRESH_POPOVER );
 ```
 
 **Back top [⬆](#TOC)**
@@ -198,7 +198,7 @@ $( document ).trigger( WPDKUIComponents.POPOVER );
 #### Refresh
 
 ```js
-$( document ).trigger( WPDKUIComponents.TOOLTIP );
+$( document ).trigger( WPDKUIComponents.REFRESH_TOOLTIP );
 ```
 
 **Back top [⬆](#TOC)**
