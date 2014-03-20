@@ -79,7 +79,7 @@ $( '#myswipe' ).on( 'change', function(e, knob, status )
 );
 ```
 
-> **NOTE** if you change the DOM dynamically, for example if you insert a swipe controls via Ajax or Javascript, **remember** that the `change` event **must be** refreshed because `$( document ).on( '#myswipe', 'onchange', ... )` alias of old `live` doesn't work. We suggest to use `$( '#myswipe' ).off( 'change' )` and then 're-bind' the event.
+> **NOTE** if you change the DOM dynamically, for example if you insert a swipe controls via Ajax or Javascript, **remember** that the `change` event **must be** refreshed because `$( document ).on( '#myswipe', 'onchange', ... )` alias of old `live` doesn't work. We suggest to use `$( '#myswipe' ).off( 'change' )` and then 're-bind' the event. However you can use `$( document ).trigger( 'WPDKUIComponents.REFRESH_SWIPE' )` event to refresh swipe after DOM update.
 
 After the changed
 
