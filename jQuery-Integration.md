@@ -28,19 +28,19 @@ WPDK provides a several method to make an autocomplete input text.
 ### Autocomplete
 
 ```js
-$( document ).trigger( 'wpdk-jquery-autocomplete' );
+$( document ).trigger( 'wpdk.jquery.autocomplete' );
 ```
 
 
 ### Data (time) picker
 
 ```js
-$( document ).trigger( 'wpdk-jquery-data-picker' );
+$( document ).trigger( 'wpdk.jquery.datapicker' );
 ```
 
 
 ### Tabs
 
 ```js
-$( document ).trigger( 'wpdk-jquery-tabs' );
+$( document ).trigger( 'wpdk.jquery.tabs' );
 ```
