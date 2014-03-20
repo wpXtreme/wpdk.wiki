@@ -25,3 +25,13 @@
   * [Introduction to available plugin enhancements](https://github.com/wpXtreme/wpdk/wiki/The-step-by-step-guide-to-writing-a-WordPress-plugin-with-full-WPDK-support#introduction-to-available-plugin-enhancements)
 * [[Shortcodes]]
 * [[Glyphs Icons]]
+* Class in deep
+  * [[WPDK Ajax]]
+  * [[WPDKCron]]
+  * [[WPDKDBTableModel]]
+    *[[WPDKDBTableRowStatuses]]
+  * [[WPDKListTableViewController]]
+* [[Introducing WPDKPreferences]]
+  * [[WPDKPreferences for users]]
+* [[Javascript UI Controls]]
+  * [[jQuery Integration]]
