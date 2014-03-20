@@ -29,7 +29,7 @@
   * [[WPDK Ajax]]
   * [[WPDKCron]]
   * [[WPDKDBTableModel]]
-    *[[WPDKDBTableRowStatuses]]
+    * [[WPDKDBTableRowStatuses]]
   * [[WPDKListTableViewController]]
 * [[Introducing WPDKPreferences]]
   * [[WPDKPreferences for users]]
