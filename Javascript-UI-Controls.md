@@ -10,6 +10,33 @@
 
 ##### PHP
 
+You can create a Swipe Control in two way
+
+```php
+<?php
+
+// UI Controls Layout
+$fields = array(
+  array(
+    array(
+      'type'  => WPDKUIControlType::SWIPE,
+      'id'    => 'swipe-control',
+      'label' => 'Swipe me',
+      'title' => 'Hello, I am a swipe',
+      'value' => 'off' // init off
+    ),
+  ),
+);
+
+$layout = new WPDKUIControlsLayout( fields );
+$layout->display();
+
+```
+
+
+
+
+
 ##### Javascript event
 
 * swipe
