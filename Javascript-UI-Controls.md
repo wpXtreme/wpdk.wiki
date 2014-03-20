@@ -33,7 +33,23 @@ $layout->display();
 
 ```
 
+Or directly
 
+```php
+<?php
+
+// UI Controls Layout
+$item =     array(
+ 'id'    => 'swipe-control',
+ 'label' => 'Swipe me',
+ 'title' => 'Hello, I am a swipe',
+ 'value' => 'off' // init off
+);
+
+$swipe_control = new WPDKUIControlSwipe( item );
+$swipe_control->display();
+
+```
 
 
 
