@@ -167,7 +167,7 @@ After this, in `process_bulk_action` of view controller, you can check the `acti
 
 
 
-### Database
+### WPDKDBListTableModel
 
 If your model is a database table you can use the `WPDKDBListTableModel` class. This class is an extends of `WPDKListTableModel`. In practice `WPDKDBListTableModel` is a merge of `WPDKDBTableModel` and `WPDKListTableModel`.
 
