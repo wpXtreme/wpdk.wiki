@@ -28,9 +28,11 @@
 * Class in deep
   * [[WPDK Ajax]]
   * [[WPDKCron]]
-  * [[WPDKDBTableModel]]
-    * [[WPDKDBTableRowStatuses]]
   * [[WPDKListTableViewController]]
+    * [[WPDKListTableViewController#wpdklisttablemodel]]
+    * [[WPDKDBListTableModel]]
+      * [[WPDKDBTableModel]]
+        * [[WPDKDBTableRowStatuses]]
 * [[Introducing WPDKPreferences]]
   * [[WPDKPreferences for users]]
 * [[Javascript UI Controls]]
