@@ -29,8 +29,8 @@
   * [[WPDK Ajax]]
   * [[WPDKCron]]
   * [[WPDKListTableViewController]]
-    * [WPDKListTableViewController](WPDKListTableViewController#wpdklisttablemodel)
-    * [WPDKListTableViewController](WPDKListTableViewController#WPDKDBListTableModel)
+    * [WPDKListTableModel](WPDKListTableViewController#wpdklisttablemodel)
+    * [WPDKDBListTableModel](WPDKListTableViewController#wpdkdblisttablemodel)
       * [[WPDKDBTableModel]]
         * [[WPDKDBTableRowStatuses]]
 * [[Introducing WPDKPreferences]]
