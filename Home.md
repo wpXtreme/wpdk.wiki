@@ -31,8 +31,8 @@
   * [[WPDKListTableViewController]]
     * [WPDKListTableModel](WPDKListTableViewController#wpdklisttablemodel)
     * [WPDKDBListTableModel](WPDKListTableViewController#wpdkdblisttablemodel)
-      * [[WPDKDBTableModel]]
-        * [[WPDKDBTableRowStatuses]]
+  * [[WPDKDBTableModel]]
+    * [[WPDKDBTableRowStatuses]]
 * [[Introducing WPDKPreferences]]
   * [[WPDKPreferences for users]]
 * [[Javascript UI Controls]]
