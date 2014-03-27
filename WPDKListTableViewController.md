@@ -109,36 +109,7 @@ class MyModel extends WPDKListTableModel {
 }
 ```
 
-The model provides several method for data as
-
-```php
-<?php
-
-  // Retrive items
-  public function select() {}
-
-  // Statuses
-  public function statuses() {}
-
-  // Process actions - called before process_bulk_action() of the view controller
-  public function process_bulk_action() {}
-
-  // Optional CRUD
-  public function create() {}   // or insert()
-  public function read() {}     // or name of item
-  public function update() {}
-  public function delete() {}
-
-  // Columns
-  public function get_columns() {}
-  public function get_sortable_columns() {}
-
-  // Statuses, Count and Actions
-  public function get_statuses() {}
-  public function get_status() {}
-  public function get_actions_with_status() {}
-  public function get_bulk_actions_with_status() {}
-```
+The model provides several method for data as interface
 
 ![Interface](https://cloud.githubusercontent.com/assets/432181/2539684/79f3ead8-b5ca-11e3-8f8d-2951afbe8660.png)
 
