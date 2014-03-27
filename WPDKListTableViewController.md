@@ -169,6 +169,12 @@ After this, in `process_bulk_action` of view controller, you can check the `acti
 
 ### Database
 
-If your model is a database table you can use the `WPDKDBTableModelListTable` class. This class is an extends of `WPDKDBTableModel` and is very similar to `WPDKListTableModel`. In practice `WPDKDBTableModelListTable` is a merge of `WPDKDBTableModel` and `WPDKListTableModel`.
+If your model is a database table you can use the `WPDKDBListTableModel` class. This class is an extends of `WPDKListTableModel`. In practice `WPDKDBListTableModel` is a merge of `WPDKDBTableModel` and `WPDKListTableModel`.
 
-![image](https://f.cloud.github.com/assets/432181/2304187/510c7c70-a20b-11e3-8d1f-cc4d1d2e7823.png)
+---
+
+> **NOTE WELL** PHP does not allow to inherit from more than one class. So one way to solve the problem is to provide a pointer to the class that you want to inherit. This class, therefore, is as if it were understood in this way: `class WPDKDBListTableModel extends WPDKListTableModel, WPDKDBTableModel {}`
+
+---
+                                                                                
+
