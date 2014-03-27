@@ -140,6 +140,8 @@ The model provides several method for data as
   public function get_bulk_actions_with_status() {}
 ```
 
+![Interface](https://cloud.githubusercontent.com/assets/432181/2539684/79f3ead8-b5ca-11e3-8f8d-2951afbe8660.png)
+
 ### Process data
 
 You'll use the `process_bulk_action` method to process the post data. The process result can be handle by `action_result` property as show below
