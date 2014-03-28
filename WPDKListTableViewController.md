@@ -111,7 +111,7 @@ class MyModel extends WPDKListTableModel {
 
 The model provides several method for data as interface
 
-![Interface](https://cloud.githubusercontent.com/assets/432181/2539684/79f3ead8-b5ca-11e3-8f8d-2951afbe8660.png)
+![image](https://cloud.githubusercontent.com/assets/432181/2547753/3665668e-b656-11e3-831d-ab1e2220c577.png)
 
 ### Process data
 
