@@ -113,6 +113,12 @@ The model provides several method for data as interface
 
 ![image](https://cloud.githubusercontent.com/assets/432181/2547753/3665668e-b656-11e3-831d-ab1e2220c577.png)
 
+As shown in the diagram above, some methods are not present in the interface as it is not required or necessary. For example
+
+* `get_filters()`
+* `get_sortable_columns()`
+* `current_action()`
+
 ### Process data
 
 You'll use the `process_bulk_action` method to process the post data. The process result can be handle by `action_result` property as show below
