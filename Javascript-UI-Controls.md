@@ -91,6 +91,21 @@ $( '#myswipe' ).on( 'changed', function(e, knob, status )
 );
 ```
 
+### Method
+
+You can read a swipe status by
+
+```js
+var status = $( swipe_control ).swipe(); // return 'off' or 'on'
+```
+
+And you can set (with animate) a swipe by
+
+```js
+$( swipe_control ).swipe( 'on' );    // or true
+$( swipe_control ).swipe( 'off' );   // or false 
+```
+
 **[Back top ⬆](#TOC)**
 
 ---
