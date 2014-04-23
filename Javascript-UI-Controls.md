@@ -1,10 +1,10 @@
 ### Overview
 
-...
+These is a several Javascript/jQuery improvements by WPDK.
 
 <a name="TOC"></a>
 * [Swipe](#swipe)
-* [Selectable CheckBoxes][#checkboxes]
+* [Selectable Checkboxes][#selectable-checkboxes]
 
 
 #### Swipe
