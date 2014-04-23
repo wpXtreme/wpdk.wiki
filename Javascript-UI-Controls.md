@@ -4,6 +4,7 @@
 
 <a name="TOC"></a>
 * [Swipe](#swipe)
+* [Selectable CheckBoxes][#checkboxes]
 
 
 #### Swipe
@@ -105,6 +106,19 @@ And you can set (with animate) a swipe by
 $( swipe_control ).swipe( 'on' );    // or true
 $( swipe_control ).swipe( 'off' );   // or false 
 ```
+
+**[Back top ⬆](#TOC)**
+
+---
+
+#### Selectable Checkboxes
+
+You can select multiple checkboxes with shift key by using
+
+```js
+$( 'input[type="checkbox"]' ).wpdkShiftSelectableCheckbox();
+```
+
 
 **[Back top ⬆](#TOC)**
 
