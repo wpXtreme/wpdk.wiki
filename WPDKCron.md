@@ -171,3 +171,34 @@ This class provides two utility methods to remove single or all cron jobs.
 **[Back top ⬆](#TOC)**
 
 ---
+
+## Where ?
+
+A cron can be added during the activation of a plugin. We must also remember to delete it when the plugin is disabled. For example:
+
+```php
+<?php
+/**
+ * Catch for activation. This method is called one shot.
+ *
+ * @brief Activation
+ */
+public function activation()
+{
+  // Init cron
+  WPXSSCouponDeleteExpiredRecurringCron::init();
+}
+/**
+ * Catch for deactivation. This method is called when the plugin is deactivate.
+ *
+ * @brief Deactivation
+ */
+public function deactivation()
+{
+  WPXSSCouponDeleteExpiredRecurringCron::init()->remove();
+}
+```
+
+**[Back top ⬆](#TOC)**
+
+---
