@@ -72,6 +72,77 @@ The `WPDKListTableViewController` class also provides
 
 ```
 
+#### Custom Rows
+
+You can customize your row by override this method
+
+```php
+<?php
+/**
+ * Generates content for a single row of the table.
+ *
+ * @brief Row
+ * @note  This method override the parent
+ *
+ * @param object $item The current item
+ */
+public function single_row( $item )
+{
+  // Custom row
+  echo '<tr class="my-class">';
+
+  // Parent
+  $this->single_row_columns( $item );
+  echo '</tr>';
+}
+```
+
+Also, you can avoid the checkbox columns by using this method
+
+```php
+<?php
+/**
+ * Return TRUE to display the checkbox, FALSE otherwise
+ *
+ * @brief Standard checkbox for group actions
+ * @since 1.5.5
+ * @note  You can override this method for your custom view. This method is called only there is a column named "cb"
+ *
+ * @param array $item The single item from items
+ *
+ * @return bool
+ */
+public function column_checkbox( $item )
+{
+  return true;
+}
+```
+
+or directly
+
+```php
+<?php
+/**
+ * Return the HTML markup for the checkbox element used for multiple selections.
+ *
+ * @brief Standard checkbox for group actions
+ * @note  Please, do not override this method directly, but use `column_checbox` instead
+ *
+ * @param array $item The single item from items
+ *
+ * @return string
+ */
+public function column_cb( $item )
+{
+  if( ! $this->column_checkbox( $item ) ) {
+    return;
+  }
+  $name  = $this->args['singular'];
+  $value = $item[ $name ];
+  return sprintf( '<input type="checkbox" name="%s[]" value="%s" />', $name, $value );
+}
+```
+
 ### WPDKListTableModel
 
 A list table model describe the data show by view controller. Your class have to subclass a generic `WPDKListTableModel` class and provides a set of method to descrive your data. A typical model is
