@@ -4,6 +4,22 @@
 * `WPDKAjaxResponse` PHP/Javascript helper
 * `wpdk_i18n.ajaxURL` Javascript URL
 
+## First... main plugin class
+
+In your plugin main class **remember** to use the delegate method `ajax` to init you Ajax subclass.
+
+```php
+/**
+ * Catch for ajax
+ *
+ * @brief Ajax
+ */
+public function ajax()
+{
+ // For example
+ YourAjaxSubclass::init();
+}
+```
 
 ## PHP subclass
 
