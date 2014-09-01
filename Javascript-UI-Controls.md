@@ -97,14 +97,14 @@ $( '#myswipe' ).on( WPDKUIComponentEvents.SWIPE_CHANGED, function(e, knob, statu
 You can read a swipe status by
 
 ```js
-var status = $( swipe_control ).swipe(); // return 'off' or 'on'
+var status = $( swipe_control ).wpdkSwipe(); // return 'off' or 'on'
 ```
 
 And you can set (with animate) a swipe by
 
 ```js
-$( swipe_control ).swipe( 'on' );    // or true
-$( swipe_control ).swipe( 'off' );   // or false 
+$( swipe_control ).wpdkSwipe( 'on' );    // or true
+$( swipe_control ).wpdkSwipe( 'off' );   // or false 
 ```
 
 **[Back top ⬆](#TOC)**
