@@ -56,14 +56,14 @@ $swipe_control->display();
 
 ##### Javascript event
 
-* swipe
-* change
-* changed
+* swipe.wpdk
+* change.wpdk.swipe
+* changed.wpdk.swipe
 
-The `swipe` event is an alias of `click`. It is trigged before the state change, similar to `change`
+The `swipe.wpdk` event is an alias of `click`. It is trigged before the state change, similar to `change`
 
 ```js
-$( '#myswipe' ).on( 'swipe', function(e, knob, status )
+$( '#myswipe' ).on( WPDKUIComponentEvents.SWIPE, function(e, knob, status )
   {
     console.log( status );  // 'on' or 'off'
   }
@@ -73,7 +73,7 @@ $( '#myswipe' ).on( 'swipe', function(e, knob, status )
 > **NOTE** you can use the `wpdk_is_bool()` global function to improved any "bool" check, as `on`, `off`, `yes`, `no`, ...
 
 ```js
-$( '#myswipe' ).on( 'change', function(e, knob, status )
+$( '#myswipe' ).on( WPDKUIComponentEvents.SWIPE_CHANGE, function(e, knob, status )
   {
     return confirm( 'Are you sure?' );
   }
@@ -85,7 +85,7 @@ $( '#myswipe' ).on( 'change', function(e, knob, status )
 After the changed
 
 ```js
-$( '#myswipe' ).on( 'changed', function(e, knob, status )
+$( '#myswipe' ).on( WPDKUIComponentEvents.SWIPE_CHANGED, function(e, knob, status )
   {
     console.log( 'Status changed in ' + status );
   }
