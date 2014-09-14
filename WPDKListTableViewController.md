@@ -42,6 +42,11 @@ class MyListTableViewController extends WPDKListTableViewController {
       'singular' => MyListTableModel::COLUMN_ID,
       'plural'   => 'my_items',
       'ajax'     => false,
+      
+      // @since 1.5.16 - WPDK extra
+      'wpdk_request_status' => 'status',
+      'wpdk_default_status' => WPDKDBTableRowStatuses::ALL,
+      'wpdk_default_action' => WPDKDBListTableModel::ACTION_EDIT,
     );
     parent::__construct( 'my-id', __( 'My Title' ), $args );
   }
