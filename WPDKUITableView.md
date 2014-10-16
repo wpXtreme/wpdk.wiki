@@ -6,7 +6,7 @@ The class `WPDKUITableView` is useful to create a subclass to display a table da
 
 Typically you will subclass `WPDKUITableView`.
 
-```
+```php
 <?php
 
 class MyTable extends WPDKUITableView {
