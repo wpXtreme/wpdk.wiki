@@ -1,0 +1,1 @@
+The class `WPDKUITableView` is useful to create a subclass to display a table data.
