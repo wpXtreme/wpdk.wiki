@@ -2,7 +2,16 @@
 
 The class `WPDKUITableView` is useful to create a subclass to display a table data.
 
-### Typical subclass
+#### Components
+
+In order to display the table view with right style, you have to use:
+
+```php
+<?php
+WPDKUIComponents::init()->enqueue( WPDKUIComponents::TABLE );
+```
+
+#### Typical subclass
 
 Typically you will subclass `WPDKUITableView`.
 
