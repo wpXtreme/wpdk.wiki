@@ -47,7 +47,7 @@ public function columns()
     // Process your model to generate the rows
 
     $items[] = array(
-      'column-id' => 'value
+      'column-id' => 'value',
     );
   }
 
@@ -62,6 +62,5 @@ public function columns()
   }
 
 }
-
 
 ```
