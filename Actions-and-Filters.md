@@ -40,7 +40,9 @@ function test_filter( value )
 }
 
 var value = wpdk_apply_filters( 'test_filter', 'none' );
+// value = 'Hello'
 ```
+
 
 
 
