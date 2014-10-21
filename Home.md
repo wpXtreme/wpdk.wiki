@@ -36,5 +36,7 @@
   * [[WPDKUITableView]]
 * [[Introducing WPDKPreferences]]
   * [[WPDKPreferences for users]]
-* [[Javascript UI Controls]]
-  * [[jQuery Integration]]
+* Javascript
+  * [[Actions and Filters]]
+  * [[Javascript UI Controls]]
+    * [[jQuery Integration]]
