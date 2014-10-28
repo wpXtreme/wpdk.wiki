@@ -93,7 +93,7 @@ or
 
 ### wpdk_geo
 
-From release 1.6.2 you can make your content geo localization.
+From release 1.7.0 you can make your content geo localization.
 You can to display content based on geolocation information of the user who is viewing the page. The new shortcode `wpdk_geo` supports these attributes (all in case insesitive):
 
 * city
