@@ -10,10 +10,10 @@
 
 The WPDK makes available a very useful set of WordPress shortcodes.
 
-* [[wpdk_is_user_logged_in]]
-* [[wpdk_is_user_not_logged_in]]
-* [[wpdk_gist]]
-* [[wpdk_geo]]
+* [wpdk_is_user_logged_in](#wpdk_is_user_logged_in)
+* [wpdk_is_user_not_logged_in](#wpdk_is_user_not_logged_in)
+* [wpdk_gist](#wpdk_gist)
+* [wpdk_geo](#wpdk_geo)
 
 ### wpdk_is_user_logged_in
 
@@ -93,6 +93,31 @@ or
 
 ### wpdk_geo
 
+From release 1.6.2 you can make your content geo localization.
+You can to display content based on geolocation information of the user who is viewing the page. The new shortcode `wpdk_geo` supports these attributes (all in case insesitive):
+
+* city
+  One or more city, eg: `city="Rome,paris"`
+
+* region
+  One or more region if supported, eg: `region="lazio,umbria"`
+
+* country_code
+  One or more standard country code, eg: `country_code="IT"`
+
+* country
+  One or more country name, eg: `country="italy,france"`
+
+Some exmaple:
+
+```
+[wpdk_geo city="Rome"]Only for Rome[/wpdk_geo]
+[wpdk_geo city="rome"]Only for Rome[/wpdk_geo]
+[wpdk_geo city="rome,landon"]Only for Rome and Landon[/wpdk_geo]
+[wpdk_geo region="lazio"]Only for Lazio[/wpdk_geo]
+[wpdk_geo country_code="IT"]Italian only[/wpdk_geo]
+[wpdk_geo country="italy"]Italian only[/wpdk_geo]
+```
 <table>
 <tr>
 <td width="100%">[[Home]]</td>
