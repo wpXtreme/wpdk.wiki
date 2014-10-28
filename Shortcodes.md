@@ -111,12 +111,29 @@ You can to display content based on geolocation information of the user who is v
 Some exmaple:
 
 ```
-[wpdk_geo city="Rome"]Only for Rome[/wpdk_geo]
-[wpdk_geo city="rome"]Only for Rome[/wpdk_geo]
-[wpdk_geo city="rome,landon"]Only for Rome and Landon[/wpdk_geo]
-[wpdk_geo region="lazio"]Only for Lazio[/wpdk_geo]
-[wpdk_geo country_code="IT"]Italian only[/wpdk_geo]
-[wpdk_geo country="italy"]Italian only[/wpdk_geo]
+[wpdk_geo city="Rome"]
+  Only for Rome
+[/wpdk_geo]
+
+[wpdk_geo city="rome"]
+  Only for Rome
+[/wpdk_geo]
+
+[wpdk_geo city="rome,london"]
+  Only for Rome and Landon
+[/wpdk_geo]
+
+[wpdk_geo region="lazio"]
+  Only for region (Italy) Lazio
+[/wpdk_geo]
+
+[wpdk_geo country_code="IT"]
+  Italian only
+[/wpdk_geo]
+
+[wpdk_geo country="italy"]
+  Italian only
+[/wpdk_geo]
 ```
 <table>
 <tr>
