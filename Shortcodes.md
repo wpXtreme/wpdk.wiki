@@ -10,7 +10,12 @@
 
 The WPDK makes available a very useful set of WordPress shortcodes.
 
-### Users shortcode
+* [[wpdk_is_user_logged_in]]
+* [[wpdk_is_user_not_logged_in]]
+* [[wpdk_gist]]
+* [[wpdk_geo]]
+
+### wpdk_is_user_logged_in
 
 In your posts, pages or custom post type you can use these shortcode to display a part of content only when an user is or not logged in. For instance:
 
@@ -24,6 +29,8 @@ This content is visibile for users logged in
 
 likewise...
 
+### wpdk_is_user_not_logged_in
+
 ```
 This content is visible to all user
 
@@ -35,7 +42,7 @@ This content is visibile for users NOT logged in
 Starting from v1.3.1 release, we addressed several improvements to `[wpdk_is_user_logged_in]` in order to filter a specific users type.
 Now you can set some special attributes to limit the range of users logged.
 
-#### Attribute supported from 1.3.1
+#### Attributes supported since 1.3.1
 
 * roles – A list of roles string, comma separated. Eg: administrator, subscriber
 * caps – A list of capabilities string, comma separated. Eg. read, level_0
@@ -72,7 +79,7 @@ This content is visibile for users with id 14 and 15
 ```
 
 
-### Coder
+### wpdk_gist
 
 If you are a Githubber :) you’ll like also:
 
@@ -83,6 +90,8 @@ or
 
 [wpdk_gist id="762771662" file="hello.php"]
 ```
+
+### wpdk_geo
 
 <table>
 <tr>
