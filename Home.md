@@ -40,5 +40,6 @@
   * [[Actions and Filters]]
   * [[jQuery Integration]]
   * [[Selectable Checkboxes]]
-  * [[Javascript UI Controls]]
+  * Javascript UI Controls
     * [[Swipe UI Control]]
+    * [[Button Toggle UI Control]]
