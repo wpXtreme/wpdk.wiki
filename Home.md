@@ -38,6 +38,7 @@
   * [[WPDKPreferences for users]]
 * Javascript
   * [[Actions and Filters]]
+  * [[jQuery Integration]]
+  * [[Selectable Checkboxes]]
   * [[Javascript UI Controls]]
     * [[Swipe UI Control]]
-  * [[jQuery Integration]]
