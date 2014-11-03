@@ -39,4 +39,5 @@
 * Javascript
   * [[Actions and Filters]]
   * [[Javascript UI Controls]]
-    * [[jQuery Integration]]
+    * [[Swipe UI Control]]
+  * [[jQuery Integration]]
