@@ -4,12 +4,14 @@ These is a several Javascript/jQuery improvements by WPDK.
 
 <a name="TOC"></a>
 * [Swipe](#swipe)
+  * [Javascript Events](#javascript-events)
+  * [Methods](#methods)
 * [Selectable Checkboxes](#selectable-checkboxes)
+* [Button Toggle](#button-toggle)
+  * [Javascript Events](#javascript-events)
 
 
-#### Swipe
-
-##### PHP
+### Swipe
 
 You can create a Swipe Control in two way
 
@@ -52,9 +54,7 @@ $swipe_control->display();
 
 ```
 
-
-
-##### Javascript event
+#### Javascript Events
 
 * swipe.wpdk
 * change.wpdk.swipe
@@ -92,7 +92,7 @@ $( '#myswipe' ).on( WPDKUIComponentEvents.SWIPE_CHANGED, function(e, knob, statu
 );
 ```
 
-### Method
+#### Methods
 
 You can read a swipe status by
 
@@ -111,12 +111,36 @@ $( swipe_control ).wpdkSwipe( 'off' );   // or false
 
 ---
 
-#### Selectable Checkboxes
+### Selectable Checkboxes
 
 You can select multiple checkboxes with shift key by using
 
 ```js
 $( 'input[type="checkbox"]' ).wpdkShiftSelectableCheckbox();
+```
+
+
+**[Back top ⬆](#TOC)**
+
+---
+
+### Button Toggle
+
+
+```html
+<button class="wpdk-ui-button-toggle"
+        data-toggle="Start">Pause</button>
+```
+
+#### Javascript Events
+
+```js
+$( document ).on( 'toggle.wpdk.button', function( e, $control, state) {
+
+  // "true" or "false"
+  console.log( state );
+ }
+);
 ```
 
 
