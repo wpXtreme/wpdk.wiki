@@ -1,0 +1,34 @@
+### Overview
+
+Useful UI class to display a progress bar bootstrap style.
+
+#### PHP Class
+
+```php
+<?php
+
+$bar             = new WPDKUIProgressBar( '', $percentage, WPDKUIProgressBarType::SUCCESS );
+$bar->animated   = true;
+$progress        = WPDKUIProgress::init( 'your-id', $bar );
+$progress->width = '30%';
+$progress->display();
+```
+
+#### Javascript
+
+```js
+
+// Chain list of bars
+$( '#your-id' ).wpdkProgressBars();
+
+// Change the percentage of first bar
+$( '#your-id' ).wpdkProgressBars( 0 ).wpdkProgressBar( { percentage : 50 } );
+
+// Arguments
+var args =  {
+  percentage         : 50|null,
+  animated           : true|false|null,
+  striped            : true|false|null,
+  display_percentage : true|false
+};
+```
