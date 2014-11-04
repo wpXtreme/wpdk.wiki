@@ -37,3 +37,20 @@ $( '#your-id' )
   .wpdkProgressBars()
   .wpdkProgressBar( { animated : false, striped : false } );
 ```
+
+### Note well
+
+```js
+
+// The follow methods done the same thing
+
+// Remove animation
+$( '#your-id' )
+  .wpdkProgressBars()
+  .wpdkProgressBar().toggleClass( 'active', false );
+
+// Remove animation (suggest)
+$( '#your-id' )
+  .wpdkProgressBars()
+  .wpdkProgressBar( { animated : false } );
+```
