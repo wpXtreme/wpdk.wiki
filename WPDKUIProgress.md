@@ -49,7 +49,7 @@ $( '#your-id' )
   .wpdkProgressBars()
   .wpdkProgressBar().toggleClass( 'active', false );
 
-// Remove animation (suggest)
+// Remove animation (suggested)
 $( '#your-id' )
   .wpdkProgressBars()
   .wpdkProgressBar( { animated : false } );
