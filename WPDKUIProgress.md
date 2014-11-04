@@ -27,6 +27,7 @@ $( '#your-id' ).wpdkProgressBars( 0 ).wpdkProgressBar( { percentage : 50 } );
 // Arguments
 var args =  {
   percentage         : {integer}|null,
+  label              : {string},
   animated           : true|false|null,
   striped            : true|false|null,
   display_percentage : true|false
