@@ -26,9 +26,14 @@ $( '#your-id' ).wpdkProgressBars( 0 ).wpdkProgressBar( { percentage : 50 } );
 
 // Arguments
 var args =  {
-  percentage         : 50|null,
+  percentage         : {integer}|null,
   animated           : true|false|null,
   striped            : true|false|null,
   display_percentage : true|false
 };
+
+// Remove animation and striped from all childrend bars
+$( '#your-id' )
+  .wpdkProgressBars()
+  .wpdkProgressBar( { animated : false, striped : false } );
 ```
