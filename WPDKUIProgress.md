@@ -42,7 +42,7 @@ $( '#your-id' )
 
 ```js
 
-// The follow methods done the same thing
+// The following methods do the same thing
 
 // Remove animation
 $( '#your-id' )
