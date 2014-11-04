@@ -34,6 +34,7 @@
   * [[WPDKDBTableModel]]
     * [[WPDKDBTableRowStatuses]]
   * [[WPDKUITableView]]
+  * [[WPDKUIProgress]]
 * [[Introducing WPDKPreferences]]
   * [[WPDKPreferences for users]]
 * Javascript
