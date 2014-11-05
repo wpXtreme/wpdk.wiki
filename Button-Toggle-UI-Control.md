@@ -59,7 +59,7 @@ $item = array(
 WPDKUIControlButton::init( $item )->display();
 ```
 
-#### Javascript Events
+### Javascript Events
 
 ```js
 $( document ).on( WPDKUIComponentEvents.TOGGLE_BUTTON, function( e, $control, state) {
