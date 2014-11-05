@@ -19,18 +19,19 @@ The toggle button has two state string: `true` and `false`. To default `false`.
 </button>
 ```
 
-In this way you can
+In this way you can:
 
 ```php
 <?php
 
-$state = ...;
+// Your own state
+$state = 'pause';
 
 ?>
 <button class="wpdk-ui-button-toggle"
-        date-current_state="<?php echo ( '..' == $state ) ? 'true' : 'false' ?>"
-        data-alternate_label="<?php echo ( '..' == $state ) ? 'Play' : 'Pause' ?>">
-  <?php echo ( '..' == $state ) ? 'Pause' : 'Play' ?>
+        date-current_state="<?php echo ( 'pause' == $state ) ? 'true' : 'false' ?>"
+        data-alternate_label="<?php echo ( 'pause' == $state ) ? 'Play' : 'Pause' ?>">
+  <?php echo ( 'pause' == $state ) ? 'Pause' : 'Play' ?>
 </button>
 ```
 
