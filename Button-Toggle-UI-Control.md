@@ -30,11 +30,33 @@ In this way you can:
 $state = 'pause';
 
 ?>
-<button class="wpdk-ui-button-toggle"
+<!-- Complete markup -->
+<button class="wpdk-ui-button-toggle wpdk-ui-button-toggle-<?php echo ( 'pause' == $state ) ? 'true' : 'false' ?>"
         date-current_state="<?php echo ( 'pause' == $state ) ? 'true' : 'false' ?>"
         data-alternate_label="<?php echo ( 'pause' == $state ) ? 'Play' : 'Pause' ?>">
   <?php echo ( 'pause' == $state ) ? 'Pause' : 'Play' ?>
 </button>
+```
+
+### CSS Classes
+
+In addition you have to set the `wpdk-ui-button-toggle-true` and `wpdk-ui-button-toggle-false` classes in order to apply some custom own styles.
+
+### Control
+
+Also, you can use the `WPDKUIControlButton` class:
+
+```php
+<?php
+
+// Prepare item
+$item = array(
+  'value'   => 'Pause',
+  'toggle'  => array( 'true', 'Play' )
+);
+
+// Display the complete markup with `wpdk-ui-button-toggle-true` classes too.
+WPDKUIControlButton::init( $item )->display();
 ```
 
 #### Javascript Events
