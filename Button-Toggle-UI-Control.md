@@ -1,14 +1,43 @@
 ### Overview
 
+The toggle button has two state string: `true` and `false`. To default `false`.
+
 ```html
+<!-- Current state "false" -->
 <button class="wpdk-ui-button-toggle"
-        data-toggle="Start">Pause</button>
+        data-alternate_label="Start">
+  Pause
+</button>
+```
+
+```html
+<!-- Current state "true" -->
+<button class="wpdk-ui-button-toggle"
+        date-current_state="true"
+        data-alternate_label="Start">
+  Pause
+</button>
+```
+
+In this way you can
+
+```php
+<?php
+
+$state = ...;
+
+?>
+<button class="wpdk-ui-button-toggle"
+        date-current_state="<?php echo ( '..' == $state ) ? 'true' : 'false' ?>"
+        data-alternate_label="<?php echo ( '..' == $state ) ? 'Play' : 'Pause' ?>">
+  <?php echo ( '..' == $state ) ? 'Pause' : 'Play' ?>
+</button>
 ```
 
 #### Javascript Events
 
 ```js
-$( document ).on( 'toggle.wpdk.button', function( e, $control, state) {
+$( document ).on( WPDKUIComponentEvents.TOGGLE_BUTTON, function( e, $control, state) {
 
   // "true" or "false"
   console.log( state );
