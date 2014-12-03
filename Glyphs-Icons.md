@@ -126,6 +126,7 @@ const STAR_HALF_ALT   = 'wpdk-icon-star-half-alt';
 const TRASH           = 'wpdk-icon-trash';
 const UPDOWN_CIRCLE   = 'wpdk-icon-updown-circle';
 const UP_OPEN         = 'wpdk-icon-up-open';
+
 // since 1.4.5
 const APPLE           = 'wpdk-icon-apple';
 const CANCEL_CIRCLED  = 'wpdk-icon-cancel-circled';
@@ -142,8 +143,10 @@ const THUMBS_UP       = 'wpdk-icon-thumbs-up';
 const THUMBS_UP_ALT   = 'wpdk-icon-thumbs-up-alt';
 const TWITTER         = 'wpdk-icon-twitter';
 const UP_BIG          = 'wpdk-icon-up-big';
+
 // since 1.4.7
 const GOOGLE_PLUS     = 'wpdk-icon-gplus';
+
 // since 1.4.21
 const CHROME          = 'wpdk-icon-chrome';
 const DOC_INV         = 'wpdk-icon-doc-inv';
@@ -152,9 +155,11 @@ const IE              = 'wpdk-icon-ie';
 const OPERA           = 'wpdk-icon-opera';
 const TAG             = 'wpdk-icon-tag';
 const TAGS            = 'wpdk-icon-tags';
+
 // since 1.5.0
 const HELP_CIRCLED    = 'wpdk-icon-help-circled';
 const INFO_CIRCLED    = 'wpdk-icon-info-circled';
+
 // since 1.7.3
 const CALENDAR_EMPTY    = 'wpdk-icon-calendar-empty';
 const CALENDAR          = 'wpdk-icon-calendar';
@@ -170,6 +175,7 @@ const OK_CIRCLED2       = 'wpdk-icon-ok-circled2';
 const OK_SQUARED        = 'wpdk-icon-ok-squared';
 const PIN               = 'wpdk-icon-pin';
 const PLUS_CIRCLED      = 'wpdk-icon-plus-circled';
+
 // Since 1.7.4
 const LINK              = 'wpdk-icon-link';
 const MENU              = 'wpdk-icon-menu';
