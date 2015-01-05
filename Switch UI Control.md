@@ -3,6 +3,8 @@
 The Switch UI Control button replace the old deprecated Swipe button.
 This control is similar to a input checkbox.
 
+![image](https://cloud.githubusercontent.com/assets/432181/5614329/5820e48c-94f0-11e4-9dc5-70cca8e17846.png)
+
 ```php
 <?php
 
