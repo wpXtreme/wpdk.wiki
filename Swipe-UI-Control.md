@@ -1,5 +1,7 @@
 ## DEPRECATED
 
+Use [[Switch UI Control]] instead
+
 ### Overview
 
 You can create a Swipe Control in two way
