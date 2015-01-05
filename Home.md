@@ -28,6 +28,10 @@
 * Class in deep
   * [[WPDK Ajax]]
   * [[WPDKCron]]
+* UI Controls
+  * [[Swipe UI Control]]
+  * [[Switch UI Control]]
+  * [[Button Toggle UI Control]]
   * [[WPDKListTableViewController]]
     * [WPDKListTableModel](WPDKListTableViewController#wpdklisttablemodel)
     * [WPDKDBListTableModel](WPDKListTableViewController#wpdkdblisttablemodel)
@@ -41,6 +45,3 @@
   * [[Actions and Filters]]
   * [[jQuery Integration]]
   * [[Selectable Checkboxes]]
-  * Javascript UI Controls
-    * [[Swipe UI Control]]
-    * [[Button Toggle UI Control]]
