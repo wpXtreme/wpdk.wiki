@@ -85,7 +85,7 @@ var $switch = $( '#switch-control' );
 
 ```
 
-#### Javascript Actions and Filters
+#### Actions and Filters
 
 
 
@@ -113,7 +113,7 @@ wpdk_do_action( 'wpdk_ui_switch_changed', options, $this );
 You can use the filter in order to change the state before switch control changed the state.
 You can use the action to catch the state changed. See also events below.
 
-#### Javascript Events
+#### Events
 
 To check "on" or "off" state use `$( this ).is( ':checked' )`
 
