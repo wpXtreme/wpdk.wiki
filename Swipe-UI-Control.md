@@ -1,3 +1,5 @@
+## DEPRECATED
+
 ### Overview
 
 You can create a Swipe Control in two way
