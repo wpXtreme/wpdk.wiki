@@ -69,7 +69,7 @@ $layout->display();
 
 When switch the control will fire an action `wp_ajax_{$on_switch}`.
 
-#### Javascript
+### Javascript
 
 You can get one or more switch ui controls by:
 
