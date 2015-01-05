@@ -21,7 +21,6 @@ $fields = array(
 
 $layout = new WPDKUIControlsLayout( fields );
 $layout->display();
-
 ```
 
 Or directly
@@ -39,8 +38,34 @@ $item =     array(
 
 $swipe_control = new WPDKUIControlSwitch( item );
 $swipe_control->display();
-
 ```
+
+### Ajax integration
+
+You can fire an Ajax action automatically
+
+```php
+<?php
+
+// UI Controls Layout
+$fields = array(
+  array(
+    array(
+      'type'      => WPDKUIControlType::SWITCH_BUTTON,
+      'id'        => 'swipe-control',
+      'on_switch' => 'my_action',
+      'label'     => 'Swipe me',
+      'title'     => 'Hello, I am a swipe',
+      'value'     => true
+    ),
+  ),
+);
+
+$layout = new WPDKUIControlsLayout( fields );
+$layout->display();
+```
+
+When switch the control will fire an action `wp_ajax_{$on_switch}`.
 
 #### Javascript
 
@@ -57,6 +82,34 @@ var $switches = $( '#my.form' ).wpdkSwitches();
 var $switch = $( '#switch-control' );
 
 ```
+
+#### Javascript Actions and Filters
+
+
+
+When you switch the control will be fire a filter and an action:
+
+```js
+
+/**
+ * Filter the switch state before change.
+ *
+ * @param {boolean} state The switch state.
+ * @param {*} control The switch control.
+ */
+wpdk_apply_filters( 'wpdk_ui_switch_state', options, $this );
+
+/**
+ * Fires when a swipe is changed.
+ *
+ * @param {object} $control The swipe control.
+ * @param {string} status The swipe status 'on'.
+ */
+wpdk_do_action( 'wpdk_ui_switch_changed', options, $this );
+```
+
+You can use the filter in order to change the state before switch control changed the state.
+You can use the action to catch the state changed. See also events below.
 
 #### Javascript Events
 
